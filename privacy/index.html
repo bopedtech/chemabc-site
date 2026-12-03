@@ -353,9 +353,10 @@ body.share { min-height: 100vh; min-height: 100dvh; display: flex; flex-directio
 
 <section id="vi" lang="vi">
 <h1>Chính sách quyền riêng tư của ChemABC</h1>
-<p class="date">Có hiệu lực từ ngày 15/11/2026</p>
+<!-- The effective date is a constant set on the day this page is published: change it here, in privacyPolicy.effective of src/i18n/{vi,en}/ui.json and the locked hash in site/__tests__/pages.test.ts together. -->
+<p class="date">Có hiệu lực từ ngày 03/12/2026</p>
 
-<div class="summary"><p>ChemABC không có đăng nhập và không hỏi tên, email hay số điện thoại của bạn. App chỉ gửi về các con số tổng của từng ngày, ví dụ hôm đó chơi bao nhiêu ván hay làm đúng bao nhiêu câu. Các con số này không kèm mã máy, địa chỉ IP hay vị trí, nên không ai biết chúng đến từ máy nào. Bạn tắt được việc gửi trong Cài đặt › Quyền riêng tư. Quảng cáo trong app là quảng cáo không cá nhân hóa của Google AdMob.</p></div>
+<div class="summary"><p>ChemABC dành cho người từ 13 tuổi trở lên. App không có đăng nhập và không hỏi tên, email hay số điện thoại của bạn. App chỉ gửi về các con số tổng của từng ngày, ví dụ hôm đó chơi bao nhiêu ván hay làm đúng bao nhiêu câu. Các con số này không kèm mã máy, địa chỉ IP hay vị trí, nên không ai biết chúng đến từ máy nào. Bạn tắt được việc gửi trong Cài đặt › Quyền riêng tư. Hiện trong app không có gì phải trả tiền, thẻ hóa học cũng không bán. Quảng cáo trong app là quảng cáo không cá nhân hóa của Google AdMob. Quảng cáo toàn màn hình hiện nhiều nhất 100 lần mỗi ngày và không bao giờ hiện giữa chừng lúc bạn đang chơi hay đang làm bài.</p></div>
 
 <h2>Ai chịu trách nhiệm</h2>
 <p>ChemABC do Boped làm và vận hành. Chính sách này áp dụng cho app ChemABC trên Android và iPhone, và cho trang mời bạn của ChemABC. Mọi câu hỏi về dữ liệu, bạn gửi về boped.tech@gmail.com.</p>
@@ -367,20 +368,21 @@ body.share { min-height: 100vh; min-height: 100dvh; display: flex; flex-directio
 <p>Trong ngày, app cộng dồn ngay trên máy những việc bạn làm, chẳng hạn:</p>
 <ul>
   <li>mở app, màn hình nào được xem, lời chào lúc đầu và các bước hướng dẫn;</li>
-  <li>số ván đã chơi, điểm, chặng đến được, chuỗi kết hợp, hợp chất ghép được;</li>
+  <li>số ván đã chơi, điểm, chặng đến được, combo, hợp chất ghép được;</li>
   <li>bài học nào được bắt đầu và học xong, câu nào làm đúng hay sai;</li>
-  <li>Thử thách, rương tuần, kiểm tra thử, Tủ đồ, trang phục và cài đặt;</li>
+  <li>nhiệm vụ, Mùa, thẻ hóa học, vật phẩm trong Túi đồ, Bảng chất, kiểm tra thử, gợi ý, trang phục, lượt khoe ảnh và cài đặt;</li>
   <li>quảng cáo được mời, được xem và đã hiện, nhắc nghỉ;</li>
   <li>lỗi của app: loại lỗi và màn hình bị lỗi, không có nội dung lỗi;</li>
   <li>số lần bạn chọn từng gợi ý trong phần góp ý.</li>
 </ul>
 <p>Thời gian và điểm được gom vào khoảng, ví dụ &quot;1 đến 2 phút&quot; hay &quot;100 đến 249 điểm&quot;. App không ghi giờ cụ thể bạn làm gì.</p>
 <p>Sang ngày mới, app gửi một bản tổng cho ngày đã qua. Bản tổng gồm ngày đó, phiên bản app, ngôn ngữ, tuần bạn mở app lần đầu, nhóm máy (hệ điều hành, cỡ màn hình) và các con số tổng. Bản tổng có thêm một dấu cho biết đó là ngày đầu tiên, hay bạn đã quay lại sau 1, 7 hoặc 30 ngày. Mỗi dấu chỉ gửi một lần.</p>
+<p>Ngày đầu tiên bạn dùng app, app gửi thêm một bản tổng của ngày đó, thường là lúc bạn rời app lần đầu. Bản này có các mục như bản tổng hằng ngày và chỉ gửi một lần, để chúng tôi đếm cả những người chỉ dùng app một ngày.</p>
 <p>Mỗi bản tổng đi kèm một mã ngẫu nhiên mới, tạo ra lúc gửi và không lưu lại. Vì vậy hai bản tổng của cùng một máy không nối được với nhau.</p>
 <p>Khi không có mạng, app giữ tối đa 7 bản tổng trên máy và gửi khi có mạng lại.</p>
 
 <h2>Khi nào app bắt đầu gửi</h2>
-<p>App không gửi gì cho tới khi bạn đánh dấu ô &quot;Tôi đồng ý với Điều khoản và Chính sách quyền riêng tư&quot; ở màn hình chào lúc mở app lần đầu, rồi bấm Bắt đầu. Hai chữ Điều khoản và Chính sách quyền riêng tư mở chính sách này. App lưu lúc bạn đồng ý, chỉ trên máy. Từ lúc đó, chế độ gửi bật sẵn. Bạn tắt được bất cứ lúc nào trong Cài đặt › Quyền riêng tư.</p>
+<p>App không gửi số liệu nào và không bật quảng cáo cho tới khi bạn đánh dấu ô &quot;Tôi đồng ý với Chính sách quyền riêng tư&quot; ở màn hình chào lúc mở app lần đầu, rồi bấm Bắt đầu. Chữ Chính sách quyền riêng tư trong câu đó mở chính sách này. App lưu lúc bạn đồng ý, chỉ trên máy. Từ lúc đó, chế độ gửi bật sẵn. Bạn tắt được bất cứ lúc nào trong Cài đặt › Quyền riêng tư.</p>
 
 <h2>Góp ý và báo lỗi</h2>
 <p>Khi bạn viết góp ý hay báo lỗi và bấm Gửi, app gửi riêng chữ bạn viết (tối đa 500 ký tự), các gợi ý bạn chọn, màn hình đang mở, phiên bản app và phiên bản hệ điều hành. Lần gửi này cũng chỉ kèm một mã ngẫu nhiên mới, không kèm mã máy. Trước khi gửi, app bỏ địa chỉ email, link và số điện thoại trong chữ. Bạn đừng viết tên hay thông tin riêng vào đây.</p>
@@ -397,26 +399,31 @@ body.share { min-height: 100vh; min-height: 100dvh; display: flex; flex-directio
 <p>Chúng tôi không bán dữ liệu và không đưa dữ liệu cho bên nào khác.</p>
 
 <h2>Quảng cáo</h2>
-<p>App hiện quảng cáo của Google AdMob và không có dải quảng cáo nhỏ. Quảng cáo toàn màn hình chỉ có ảnh và chữ, không có video. Quảng cáo này hiện ngắn, ngay sau khi bạn xong một ván, một bài, một lượt luyện tập hay một đề thi thử và trước khi màn hình kết quả hiện ra. Kết quả được lưu trước khi quảng cáo hiện. Quảng cáo không bao giờ hiện lúc mở app, lúc bắt đầu, giữa chừng hay khi bạn rời màn hình kết quả. Không có quảng cáo ở 3 lượt đầu khi bạn mới dùng app (tính cả phần hướng dẫn lần đầu), khi bạn bấm X để thoát, sau một ván dưới 20 giây, khi app nhắc bạn nghỉ, và trong 1 phút sau một quảng cáo khác. Mỗi ngày có nhiều nhất 40 lần. Quảng cáo có thưởng chỉ chạy khi bạn tự chọn xem, tối đa 10 lần mỗi ngày, ở 3 chỗ: chơi tiếp một ván, giữ chuỗi ngày học và gợi ý trong đề thi thử. Ngày thử thách cũ mở được ngay, không cần xem quảng cáo.</p>
+<p>App hiện quảng cáo của Google AdMob và không có dải quảng cáo nhỏ. Quảng cáo toàn màn hình chỉ có ảnh và chữ, không có video. Ván chơi nào xong cũng có một quảng cáo ngắn trước khi hiện kết quả của ván, và kết quả được lưu trước khi quảng cáo hiện. Bài học, lượt luyện tập và đề thi thử thì quảng cáo hiện khi bạn đã xem kết quả và rời màn hình kết quả. Quảng cáo không bao giờ hiện lúc mở app, lúc bắt đầu hay giữa chừng. Không có quảng cáo sau ván đầu tiên bạn chơi, khi bạn bấm X thoát mà chưa có kết quả, sau một ván dưới 20 giây, khi app nhắc bạn nghỉ, và trong 1 phút sau một quảng cáo có thưởng. Mỗi ngày có nhiều nhất 100 lần. Quảng cáo có thưởng chỉ chạy khi bạn tự chọn xem, tối đa 10 lần mỗi ngày, ở 4 chỗ: chơi tiếp một ván, giữ chuỗi ngày, gợi ý trong đề thi thử và lấy thêm một vật phẩm khi đã hết.</p>
 <p>Mọi yêu cầu quảng cáo chỉ xin quảng cáo không cá nhân hóa, tức là không dựa vào những gì bạn đã làm trước đó, và giới hạn nội dung quảng cáo ở mức PG.</p>
 <p>Để hiện quảng cáo và chống gian lận, Google tự thu một số dữ liệu qua bộ công cụ quảng cáo của họ: địa chỉ IP (có thể dùng để ước lượng vị trí chung), thao tác với quảng cáo, thông tin về hiệu năng của app và các mã định danh của máy. Trên Android 13 trở lên, app chặn quyền đọc mã quảng cáo. Trên Android cũ hơn, bộ công cụ của Google có thể đọc mã này. Google xử lý dữ liệu này theo Chính sách quyền riêng tư của Google.</p>
 
 <h2>Thông báo nhắc học</h2>
 <p>Nếu bạn cho phép, app tự đặt lịch nhắc học ngay trên máy, 2 đến 3 lần một ngày, không trước 6:30 sáng và không sau 21:30. Lúc đầu nhắc vào giờ cố định. Sau vài ngày học, app nhắc vào giờ bạn hay học. Ngày nào bạn đã học thì không nhắc nữa, và bạn ít vào app thì app nhắc thưa dần rồi dừng. Bản tổng chỉ ghi giờ nhắc đã khớp với giờ bạn hay học hay chưa, không ghi giờ cụ thể. Bạn tắt nhắc học bằng công tắc &quot;Nhắc học&quot; trong Cài đặt của app, hoặc tắt thông báo trong cài đặt của điện thoại.</p>
+<p>Lời nhắc có thể kể một điều về hóa học, đố nhanh một câu, tóm tắt tuần học của bạn, hoặc báo tin về thẻ, Mùa và trang phục. App soạn các lời nhắc này ngay trên máy từ những gì bạn đã làm, không gửi gì đi và không nhận gì về.</p>
+<p>Thư viện thông báo mà app dùng có kèm phần nhận thông báo từ xa của Google (Firebase Cloud Messaging). App không thiết lập phần này, nên máy chủ không gửi được thông báo nào tới máy bạn.</p>
+
+<h2>Khoe kết quả</h2>
+<p>Khi bạn bấm Khoe, app vẽ một tấm ảnh ngay trên máy. Có ảnh cho kỷ lục mới, xong một khóa, đủ một bộ thẻ, trang phục Mùa mới và điểm của một bài, một ván hay một đề. Ảnh có tên app, điều bạn vừa làm được, một dòng chữ, Bé Bình, và có thể in link trang web của ChemABC. Ảnh không có tên hay thông tin nào về bạn. App mở khung chia sẻ của điện thoại để bạn tự chọn gửi ảnh đi đâu. App không tải gì lên và không tự gửi ảnh cho ai, kể cả chúng tôi. Bản tổng chỉ đếm số lần khung chia sẻ được mở, theo từng loại ảnh.</p>
 
 <h2>Link mời bạn</h2>
 <p>Mỗi máy có một mã mời gồm 6 ký tự ngẫu nhiên, nằm trong link bạn chia sẻ. App không đọc danh bạ và không biết bạn gửi link cho ai.</p>
-<p>Khi ai đó mở link mời, trang mời gửi về PostHog một sự kiện gồm mã mời và loại máy (Android, iPhone hay loại khác), kèm một mã ngẫu nhiên mới tạo cho lần mở đó. Trang mời không dùng cookie.</p>
-<p>Trên Android, lần đầu mở app, app đọc thông tin giới thiệu cài đặt (install referrer) mà Google Play cung cấp. Nếu app được cài qua link mời, bản tổng đếm thêm một lượt cài qua link mời, không kèm mã mời.</p>
+<p>Nếu chúng tôi bật đếm lượt mở, mỗi lần ai đó mở link mời, trang mời gửi về PostHog một sự kiện gồm mã mời và loại máy (Android, iPhone hay loại khác), kèm một mã ngẫu nhiên mới tạo cho lần mở đó. Trang mời không dùng cookie.</p>
+<p>Trên Android, lần đầu mở app, app đọc thông tin giới thiệu cài đặt (install referrer) mà Google Play cung cấp. Nếu app được cài qua link mời, bản tổng đếm thêm một lượt cài qua link mời, không kèm mã mời. Nếu app được cài qua link của một tấm ảnh khoe, bản tổng đếm thêm một lượt cài theo loại ảnh đó (kỷ lục, xong khóa, bộ thẻ đủ, trang phục Mùa hay điểm). Cả hai lượt đếm đều không kèm mã mời hay mã máy.</p>
 
 <h2>Câu hỏi mới và cấu hình</h2>
 <p>Khi có mạng, app tải cấu hình và bộ câu hỏi mới từ trang web của ChemABC. Như mọi lượt tải trang web, nơi lưu trữ trang web nhận địa chỉ IP của máy để gửi file về. Các lượt tải này không kèm dữ liệu nào của bạn. App cũng đọc giờ của trang web để biết giờ trên máy có bị chỉnh hay không, và không gửi giờ đó đi đâu.</p>
 
 <h2>Dữ liệu chỉ nằm trên máy</h2>
-<p>Tiến độ học, chuỗi ngày học, tem ngày, cúp, trang phục, kỷ lục, giờ nhắc, ngôn ngữ và âm thanh được lưu trong bộ nhớ của app trên máy bạn. Những thứ này không được gửi đi, ngoài các con số tổng đã kể ở trên.</p>
+<p>Tiến độ học, chuỗi ngày, tem ngày, cúp, điểm Mùa, thẻ hóa học, vật phẩm trong Túi đồ, Bảng chất, trang phục, kỷ lục, giờ nhắc, ngôn ngữ và âm thanh được lưu trong bộ nhớ của app trên máy bạn. Những thứ này không được gửi đi, ngoài các con số tổng đã kể ở trên.</p>
 
 <h2>Ai dùng ChemABC</h2>
-<p>ChemABC dành cho mọi người muốn học hóa. App không hỏi tuổi và làm như nhau với mọi người: chỉ gửi con số tổng, không có mã máy, quảng cáo không cá nhân hóa. Nếu bạn còn nhỏ, hãy cho cha mẹ xem chính sách này. Phụ huynh có câu hỏi thì email cho chúng tôi.</p>
+<p>ChemABC dành cho người từ 13 tuổi trở lên. App không hỏi tuổi và làm như nhau với mọi người: chỉ gửi con số tổng, không có mã máy, quảng cáo không cá nhân hóa. Phụ huynh có câu hỏi thì email cho chúng tôi.</p>
 
 <h2>Cách dừng gửi và xóa dữ liệu</h2>
 <ul>
@@ -435,9 +442,9 @@ body.share { min-height: 100vh; min-height: 100dvh; display: flex; flex-directio
 
 <section id="en" lang="en">
 <h1>ChemABC privacy policy</h1>
-<p class="date">Effective 15 November 2026</p>
+<p class="date">Effective 3 December 2026</p>
 
-<div class="summary"><p>ChemABC has no sign-in and never asks for your name, email or phone number. The app only sends us totals for each day, such as how many rounds were played or how many answers were right that day. These totals carry no device ID, IP address or location, so nobody can tell which phone they came from. You can turn sending off in Settings › Privacy. The ads in the app are non-personalised Google AdMob ads.</p></div>
+<div class="summary"><p>ChemABC is for people aged 13 and over. It has no sign-in and never asks for your name, email or phone number. The app only sends us totals for each day, such as how many rounds were played or how many answers were right that day. These totals carry no device ID, IP address or location, so nobody can tell which phone they came from. You can turn sending off in Settings › Privacy. Nothing in the app costs money right now, and chemistry cards are not for sale. The ads in the app are non-personalised Google AdMob ads. Full-screen ads show at most 100 times a day and never in the middle of a round or a lesson.</p></div>
 
 <h2>Who is responsible</h2>
 <p>ChemABC is made and run by Boped. This policy covers the ChemABC app on Android and iPhone, and the ChemABC invite page. Send any question about data to boped.tech@gmail.com.</p>
@@ -451,18 +458,19 @@ body.share { min-height: 100vh; min-height: 100dvh; display: flex; flex-directio
   <li>opening the app, which screens were seen, the welcome screen and the guide steps;</li>
   <li>rounds played, scores, the stage reached, combos, compounds made;</li>
   <li>which lessons were started and finished, which questions were answered right or wrong;</li>
-  <li>Challenges, the weekly chest, practice tests, the Wardrobe, costumes and settings;</li>
+  <li>quests, Seasons, chemistry cards, items in the Bag, the compound table, practice tests, hints, outfits, shares and settings;</li>
   <li>ads offered, watched and shown, break reminders;</li>
   <li>app errors: the kind of error and the screen, without the error text;</li>
   <li>how often each quick answer in the feedback sheet was picked.</li>
 </ul>
 <p>Times and scores go into ranges, such as &quot;1 to 2 minutes&quot; or &quot;100 to 249 points&quot;. The app does not record when exactly you did something.</p>
 <p>When a new day starts, the app sends one summary for the day before. It holds that day, the app version, the language, the week you first opened the app, a rough device group (system and screen size) and the totals. It also carries a mark for the first day, or for coming back after 1, 7 or 30 days. Each mark is sent only once.</p>
+<p>On your first day with the app, it also sends one summary of that day, usually when you first leave the app. It holds the same items as a daily summary and is sent only once, so we can also count people who use the app for just one day.</p>
 <p>Each summary goes with a new random ID, made when it is sent and never kept. So two summaries from the same phone cannot be linked.</p>
 <p>With no connection, the app keeps up to 7 summaries on your device and sends them once it is back online.</p>
 
 <h2>When the app starts sending</h2>
-<p>Nothing is sent until you tick &quot;I agree to the Terms and the Privacy Policy&quot; on the welcome screen of the first launch and press Start. Both names open this policy. The app keeps the time you agreed, on your phone only. From then on sending is on by default, and you can turn it off at any time in Settings › Privacy.</p>
+<p>The app sends no usage data and starts no ads until you tick &quot;I agree to the Privacy Policy&quot; on the welcome screen of the first launch and press Start. The words Privacy Policy open this policy. The app keeps the time you agreed, on your phone only. From then on sending is on by default, and you can turn it off at any time in Settings › Privacy.</p>
 
 <h2>Feedback and bug reports</h2>
 <p>When you write feedback or a bug report and press Send, the app sends what you wrote (up to 500 characters) on its own, with the quick answers you picked, the screen you were on, the app version and the system version. This also goes with a new random ID only, never a device ID. Before sending, the app removes email addresses, links and phone numbers from the text. Please do not write your name or anything private there.</p>
@@ -479,26 +487,31 @@ body.share { min-height: 100vh; min-height: 100dvh; display: flex; flex-directio
 <p>We do not sell data and do not pass it to anyone else.</p>
 
 <h2>Ads</h2>
-<p>The app shows Google AdMob ads and no banner ads. A full-screen ad has only pictures and text, never video. It is a short ad that shows right after you finish a round, a lesson, a practice set or a practice test, before the result screen appears. Your result is saved before the ad shows. It never shows when the app opens, when something starts, in the middle of it, or when you leave a result screen. There is no ad in your first 3 activities as a new user (the first-time guide included), when you leave with X, after a round shorter than 20 seconds, when the app reminds you to take a break, or within 1 minute of another ad. It shows at most 40 times a day. A rewarded ad plays only when you choose to watch it, up to 10 a day, in 3 places: continuing a round, keeping your streak, and a hint in a practice test. Past challenge days open right away, with no ad.</p>
+<p>The app shows Google AdMob ads and no banner ads. A full-screen ad has only pictures and text, never video. After every game round, a short one shows before the round's result, and your result is saved before the ad shows. After a lesson, a practice set or a practice test, it shows once you have seen the result and left the result screen. It never shows when the app opens, when something starts, or in the middle of it. There is no ad after your very first round, when you leave with X before there is a result, after a round shorter than 20 seconds, when the app reminds you to take a break, or within 1 minute of a rewarded ad. It shows at most 100 times a day. A rewarded ad plays only when you choose to watch it, up to 10 a day, in 4 places: continuing a round, keeping your streak, a hint in a practice test, and one more of an item you have run out of.</p>
 <p>Every ad request asks for non-personalised ads only, meaning ads that do not use what you did before, and limits ad content to the PG rating.</p>
 <p>To show ads and prevent fraud, Google collects some data itself through its ads SDK: the IP address (which can be used to estimate a general location), interactions with ads, app performance information and device identifiers. On Android 13 and later the app blocks access to the advertising ID. On older Android versions, Google's SDK may read it. Google handles this data under the Google Privacy Policy.</p>
 
 <h2>Reminders</h2>
 <p>If you allow it, the app schedules study reminders on your device, 2 to 3 a day, never before 6:30 in the morning or after 21:30. At first they come at set times. After a few days of study, they come at the hours you usually study. On a day you have already studied there are no more reminders, and if you open the app less, they come less often and then stop. The summary only counts whether the reminder times follow your study hours yet, never the times themselves. You can turn reminders off with the &quot;Study reminders&quot; switch in the app's Settings, or turn off notifications in your phone's settings.</p>
+<p>A reminder may share a chemistry fact, ask a quick question, sum up your week, or tell you about your cards, the Season and outfits. The app writes these reminders on your device from what you have done, and sends or receives nothing for them.</p>
+<p>The notification library the app uses includes Google's remote push service (Firebase Cloud Messaging). The app does not set it up, so no notification is ever pushed to your device from a server.</p>
+
+<h2>Sharing a result</h2>
+<p>When you tap Show off, the app draws a picture on your device. There is a picture for a new record, a finished course, a full card set, a new Season outfit, and the score of a lesson, a round or a test. It shows the app name, what you just did, a short line, Bé Bình, and it can print the ChemABC website link. It carries nothing about you, not even a name. The app opens your phone's share sheet, so you choose where the picture goes. The app uploads nothing and never sends the picture to anyone itself, us included. The summary only counts that the share sheet was opened, for each kind of picture.</p>
 
 <h2>Invite links</h2>
 <p>Each device has an invite code of 6 random characters, which sits in the link you share. The app does not read your contacts and does not know who you send the link to.</p>
-<p>When someone opens an invite link, the invite page sends PostHog one event with the invite code and the kind of device (Android, iPhone or other), plus a new random ID made for that visit. The invite page uses no cookies.</p>
-<p>On Android, at the first launch, the app reads the install referrer that Google Play provides. If the app was installed through an invite link, the summary counts one install through an invite link, without the invite code.</p>
+<p>If we have visit counting switched on, each time someone opens an invite link the page sends PostHog one event with the invite code and the kind of device (Android, iPhone or other), plus a new random ID made for that visit. The invite page uses no cookies.</p>
+<p>On Android, at the first launch, the app reads the install referrer that Google Play provides. If the app was installed through an invite link, the summary counts one install through an invite link, without the invite code. If it was installed through the link of a shared picture, the summary counts one install for that kind of picture (record, course, card set, Season outfit or score). Neither count carries an invite code or any ID.</p>
 
 <h2>New questions and settings from our site</h2>
 <p>When online, the app downloads its settings and new question sets from the ChemABC website. As with any web download, the site's host receives the device's IP address to send the files back. These downloads carry none of your data. The app also reads the website's clock to check whether the time on the device was changed, and sends that time nowhere.</p>
 
 <h2>Data that stays on your device</h2>
-<p>Your progress, streak, daily stamps, cups, costumes, best scores, reminder times, language and sound settings are kept in the app's storage on your device. None of this is sent anywhere, apart from the totals described above.</p>
+<p>Your progress, streak, daily stamps, cups, Season points, chemistry cards, items in the Bag, the compound table, outfits, best scores, reminder times, language and sound settings are kept in the app's storage on your device. None of this is sent anywhere, apart from the totals described above.</p>
 
 <h2>Who ChemABC is for</h2>
-<p>ChemABC is for anyone who wants to learn chemistry. The app asks no one's age and works the same way for everyone: totals only, no device ID, non-personalised ads. If you are young, show this policy to a parent. Parents with questions can email us.</p>
+<p>ChemABC is for people aged 13 and over. The app asks no one's age and works the same way for everyone: totals only, no device ID, non-personalised ads. Parents with questions can email us.</p>
 
 <h2>How to stop sending or remove data</h2>
 <ul>

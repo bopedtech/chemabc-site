@@ -1,15 +1,15 @@
 {
   "breakAd": {
-    "gapSec": 60,
-    "freeActivities": 3,
+    "gapSec": 0,
+    "freeActivities": 1,
     "activityEvery": 1,
-    "sessionMax": 40,
-    "dayMax": 40,
+    "sessionMax": 100,
+    "dayMax": 100,
     "rewardGapSec": 60,
     "minRunSec": 20,
     "sessionFreeSec": 0
   },
   "analyticsSampleRate": 1,
-  "contentVersion": 1,
+  "contentVersion": 3,
   "contentUrl": "https://bopedtech.github.io/chemabc-site/content/bank.json"
 }
