@@ -11,5 +11,6 @@
   },
   "analyticsSampleRate": 1,
   "contentVersion": 3,
-  "contentUrl": "https://bopedtech.github.io/chemabc-site/content/bank.json"
+  "contentUrl": "https://bopedtech.github.io/chemabc-site/content/bank.json",
+  "storeListed": true
 }
