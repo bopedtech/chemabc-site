@@ -238,11 +238,10 @@ th.r, td.r { text-align: right; }
   .hero .cell { width: 46px; height: 46px; font-size: 18px; }
   .btn { padding: 12px 14px; font-size: 17px; gap: 8px; }
 }
-.shots { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(160px, 58%); gap: 14px; overflow-x: auto; overscroll-behavior-x: contain; scroll-snap-type: x mandatory; padding: 4px 2px 14px; scrollbar-width: thin; scrollbar-color: var(--line-strong) transparent; }
+.shots { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(176px, 64%); gap: 14px; overflow-x: auto; overscroll-behavior-x: contain; scroll-snap-type: x mandatory; padding: 4px 2px 14px; scrollbar-width: thin; scrollbar-color: var(--line-strong) transparent; }
 .shots figure { margin: 0; scroll-snap-align: start; }
-.shots img { width: 100%; aspect-ratio: 9 / 16; object-fit: cover; border-radius: 22px; border: 5px solid #141B3A; box-shadow: var(--card-lift); background: #141B3A; }
-.shots figcaption { margin-top: 10px; text-align: center; font: 800 16px/1.35 var(--font-display); }
-@media (min-width: 720px) { .shots { grid-auto-flow: row; grid-template-columns: repeat(4, 1fr); overflow: visible; } }
+.shots img { width: 100%; aspect-ratio: 9 / 16; object-fit: cover; border-radius: 20px; border: 1px solid var(--line-strong); box-shadow: var(--card-lift); background: var(--surface); }
+@media (min-width: 720px) { .shots { grid-auto-flow: row; grid-template-columns: repeat(4, 1fr); gap: 16px; overflow: visible; } }
 .parts { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px 10px; }
 .parts li { display: grid; justify-items: center; gap: 6px; text-align: center; font: 800 15px/1.35 var(--font-display); }
 .parts img { width: 60px; height: 60px; }

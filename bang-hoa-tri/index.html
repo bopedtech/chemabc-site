@@ -238,11 +238,10 @@ th.r, td.r { text-align: right; }
   .hero .cell { width: 46px; height: 46px; font-size: 18px; }
   .btn { padding: 12px 14px; font-size: 17px; gap: 8px; }
 }
-.shots { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(160px, 58%); gap: 14px; overflow-x: auto; overscroll-behavior-x: contain; scroll-snap-type: x mandatory; padding: 4px 2px 14px; scrollbar-width: thin; scrollbar-color: var(--line-strong) transparent; }
+.shots { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(176px, 64%); gap: 14px; overflow-x: auto; overscroll-behavior-x: contain; scroll-snap-type: x mandatory; padding: 4px 2px 14px; scrollbar-width: thin; scrollbar-color: var(--line-strong) transparent; }
 .shots figure { margin: 0; scroll-snap-align: start; }
-.shots img { width: 100%; aspect-ratio: 9 / 16; object-fit: cover; border-radius: 22px; border: 5px solid #141B3A; box-shadow: var(--card-lift); background: #141B3A; }
-.shots figcaption { margin-top: 10px; text-align: center; font: 800 16px/1.35 var(--font-display); }
-@media (min-width: 720px) { .shots { grid-auto-flow: row; grid-template-columns: repeat(4, 1fr); overflow: visible; } }
+.shots img { width: 100%; aspect-ratio: 9 / 16; object-fit: cover; border-radius: 20px; border: 1px solid var(--line-strong); box-shadow: var(--card-lift); background: var(--surface); }
+@media (min-width: 720px) { .shots { grid-auto-flow: row; grid-template-columns: repeat(4, 1fr); gap: 16px; overflow: visible; } }
 .parts { list-style: none; margin: 0; padding: 0; display: grid; grid-template-columns: repeat(3, 1fr); gap: 16px 10px; }
 .parts li { display: grid; justify-items: center; gap: 6px; text-align: center; font: 800 15px/1.35 var(--font-display); }
 .parts img { width: 60px; height: 60px; }
@@ -415,7 +414,7 @@ body.share { min-height: 100vh; min-height: 100dvh; display: flex; flex-directio
 <aside class="play stage th-forest" aria-labelledby="play-title">
 <h2 id="play-title">Luyện bằng game 2 phút</h2>
 <img src="../static/img/bebinh-cheer.webp" width="104" height="104" alt="" loading="lazy">
-<p>Trong Xếp công thức, đặt kim loại cạnh phi kim đủ tay hóa trị là ô nổ thành chất thật và lưu vào Bảng 62 chất.</p>
+<p>Trong Xếp công thức, đặt kim loại cạnh phi kim đủ tay hóa trị là ô nổ thành công thức thật.</p>
 <div class="go"><a class="btn btn-accent" href="https://play.google.com/store/apps/details?id=com.boped.chemabc&amp;referrer=utm_source%3Dsite%26utm_campaign%3Dbang-hoa-tri"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5v11"/><path d="M7.5 10.5 12 15l4.5-4.5"/><path d="M4.5 15.5v2.5a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2v-2.5"/></svg>Tải trên Google Play</a><small>Android · không cần tài khoản · dùng offline</small></div>
 </aside>
 </div></main>
