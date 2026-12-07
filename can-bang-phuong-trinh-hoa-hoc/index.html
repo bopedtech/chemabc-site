@@ -351,17 +351,17 @@ body.share { min-height: 100vh; min-height: 100dvh; display: flex; flex-directio
 <main id="main"><div class="band"><div class="wrap read">
 <h1>Cách cân bằng phương trình hóa học</h1>
 <img class="mascot" src="../static/img/bebinh-explain.webp" width="132" height="132" alt="Bé Bình, chiếc bình tam giác của ChemABC">
-<p class="lede">Đếm nguyên tử ở hai vế rồi đặt hệ số cho hai vế bằng nhau. Các ví dụ đi từ dễ tới oxi hóa khử, giải từng bước như Bé Bình giảng trong app.</p>
+<p class="lede">Đếm số nguyên tử từng nguyên tố ở hai vế rồi đặt hệ số cho bằng nhau. Các ví dụ đi từ dễ tới oxi hóa khử, giải từng bước giống cách Bé Bình hướng dẫn trong app.</p>
 </div><div class="wave" aria-hidden="true"><svg viewBox="0 0 1200 40" preserveAspectRatio="none"><path class="back" d="M0 16 C 100 2, 200 2, 300 16 S 500 30, 600 16 S 800 2, 900 16 S 1100 30, 1200 16 V 40 H 0 Z"/><path class="front" d="M0 24 C 100 10, 200 10, 300 24 S 500 38, 600 24 S 800 10, 900 24 S 1100 38, 1200 24 V 40 H 0 Z"/></svg></div></div>
 <div class="wrap read">
 <section class="section" aria-labelledby="b1"><h2 id="b1">Các bước</h2>
 <ol class="steps">
 <li>Đếm số nguyên tử của từng nguyên tố ở hai vế khi mọi hệ số đều là 1.</li>
-<li>Bắt đầu từ một chất, tạm cho hệ số 1.</li>
-<li>Xét lần lượt từng nguyên tố: chất nào cần góp bao nhiêu nguyên tử thì chia cho số nguyên tử trong một phân tử của nó, ra hệ số. Nhóm nguyên tử không đổi ở hai vế thì đếm cả nhóm như một đơn vị cũng được.</li>
-<li>Hệ số ra phân số thì tạm giữ, cuối cùng nhân mọi hệ số lên để khử mẫu.</li>
-<li>Kiểm tra lại: hai vế phải có cùng số nguyên tử của từng nguyên tố.</li>
-<li class="redox">Phản ứng oxi hóa khử thì xét số oxi hóa trước. Số electron nhường phải bằng số electron nhận, nên nhân hai bên theo bội chung nhỏ nhất rồi mới đếm phần còn lại.</li>
+<li>Chọn một chất để bắt đầu, tạm cho hệ số 1.</li>
+<li>Xét lần lượt từng nguyên tố: chất nào cần góp bao nhiêu nguyên tử thì chia cho số nguyên tử trong một phân tử của nó để ra hệ số. Nhóm nguyên tử giữ nguyên ở hai vế thì đếm cả nhóm như một khối cũng được.</li>
+<li>Hệ số ra phân số thì cứ tạm giữ, đến bước cuối nhân toàn bộ hệ số lên để bỏ mẫu.</li>
+<li>Kiểm tra lại sao cho hai vế có cùng số nguyên tử ở mọi nguyên tố.</li>
+<li class="redox">Với phản ứng oxi hóa khử, tìm số oxi hóa trước. Số electron nhường phải bằng số electron nhận, nên nhân hai bên theo bội chung nhỏ nhất rồi mới đếm phần còn lại.</li>
 </ol></section>
 <section class="section" aria-labelledby="b2"><h2 id="b2">Ví dụ</h2>
 <p class="note">Ô để trống tính là hệ số 1.</p>
@@ -385,7 +385,7 @@ body.share { min-height: 100vh; min-height: 100dvh; display: flex; flex-directio
 <details class="worked"><summary><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"/></svg>Lời giải từng bước</summary>
 <ol>
 <li>Đếm số nguyên tử khi mọi hệ số đều là 1. Vế trái: Al 1, H 2, S 1, O 4. Vế phải: Al 2, H 2, S 3, O 12.</li>
-<li>Nhóm <span class="f">SO<sub>4</sub></span> không đổi ở cả hai vế, nên đếm cả nhóm như một đơn vị cũng được.</li>
+<li>Nhóm <span class="f">SO<sub>4</sub></span> giữ nguyên ở hai vế, nên đếm cả nhóm như một khối.</li>
 <li>Bắt đầu từ <span class="f">Al<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub></span>, tạm cho hệ số 1.</li>
 <li>Xét Al: <span class="f">Al</span> cần góp 2 nguyên tử Al, mỗi <span class="f">Al</span> có 1. Vậy hệ số của <span class="f">Al</span> là 2.</li>
 <li>Xét S: <span class="f">H<sub>2</sub>SO<sub>4</sub></span> cần góp 3 nguyên tử S, mỗi <span class="f">H<sub>2</sub>SO<sub>4</sub></span> có 1. Vậy hệ số của <span class="f">H<sub>2</sub>SO<sub>4</sub></span> là 3.</li>
@@ -414,9 +414,9 @@ body.share { min-height: 100vh; min-height: 100dvh; display: flex; flex-directio
 <div class="stage-row"><span class="lab">Sau</span><div><p class="eq" role="img" aria-label="3 Cu + 8 HNO3 tạo thành 3 Cu(NO3)2 + 2 NO + 4 H2O, điều kiện loãng"><span class="side"><span class="term"><span class="slot on">3</span><span class="f">Cu</span></span><span class="term"><span class="op">+</span><span class="slot on">8</span><span class="f">HNO<sub>3</sub></span></span></span><span class="rhs"><span class="arr"><span class="cond">loãng</span><svg class="arr-line" viewBox="0 0 48 14" aria-hidden="true" focusable="false"><path d="M2 7h40" /><path d="M36 2l8 5-8 5" /></svg></span><span class="side"><span class="term"><span class="slot on">3</span><span class="f">Cu(NO<sub>3</sub>)<sub>2</sub></span></span><span class="term"><span class="op">+</span><span class="slot on">2</span><span class="f">NO</span></span><span class="term"><span class="op">+</span><span class="slot on">4</span><span class="f">H<sub>2</sub>O</span></span></span></span></p><div class="tally"><span class="pill ok">Cu 3 = 3</span><span class="pill ok">H 8 = 8</span><span class="pill ok">N 8 = 8</span><span class="pill ok">O 24 = 24</span></div></div></div>
 <details class="worked"><summary><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"/></svg>Lời giải từng bước</summary>
 <ol>
-<li>Cu đổi số oxi hóa: 0 trong <span class="f">Cu</span>, +2 trong <span class="f">Cu(NO<sub>3</sub>)<sub>2</sub></span>.</li>
-<li>N đổi số oxi hóa: +5 trong <span class="f">HNO<sub>3</sub></span>, +2 trong <span class="f">NO</span>.</li>
-<li>Chỉ một phần N trong <span class="f">HNO<sub>3</sub></span> đổi số oxi hóa. Phần còn lại giữ nguyên +5, chỉ để tạo muối <span class="f">Cu(NO<sub>3</sub>)<sub>2</sub></span> (phần làm môi trường).</li>
+<li>Cu đổi số oxi hóa từ 0 trong <span class="f">Cu</span> sang +2 trong <span class="f">Cu(NO<sub>3</sub>)<sub>2</sub></span>.</li>
+<li>N đổi số oxi hóa từ +5 trong <span class="f">HNO<sub>3</sub></span> sang +2 trong <span class="f">NO</span>.</li>
+<li>Chỉ một phần N trong <span class="f">HNO<sub>3</sub></span> đổi số oxi hóa. Phần còn lại giữ +5 trong <span class="f">Cu(NO<sub>3</sub>)<sub>2</sub></span> (phần môi trường).</li>
 <li>Cu nhường 2e, số oxi hóa tăng từ 0 lên +2.</li>
 <li>N nhận 3e, số oxi hóa giảm từ +5 xuống +2.</li>
 <li>Số electron nhường phải bằng số electron nhận. BCNN của 2 và 3 là 6, nên nhân bên nhường với 3, bên nhận với 2.</li>
@@ -432,8 +432,8 @@ body.share { min-height: 100vh; min-height: 100dvh; display: flex; flex-directio
 <aside class="play stage th-ocean" aria-labelledby="play-title">
 <h2 id="play-title">Luyện bằng game 2 phút</h2>
 <img src="../static/img/bebinh-cheer.webp" width="104" height="104" alt="" loading="lazy">
-<p>Kéo hệ số vào trước từng chất rồi bấm Kiểm tra. Sai thì Bé Bình gợi ý một dòng.</p>
-<div class="go"><a class="btn btn-accent" href="https://play.google.com/store/apps/details?id=com.boped.chemabc&amp;referrer=utm_source%3Dsite%26utm_campaign%3Dcan-bang-phuong-trinh"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5v11"/><path d="M7.5 10.5 12 15l4.5-4.5"/><path d="M4.5 15.5v2.5a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2v-2.5"/></svg>Tải trên Google Play</a><small>Android · miễn phí</small></div>
+<p>Kéo hệ số vào trước từng chất rồi bấm Kiểm tra. Sai lần đầu có gợi ý một dòng cùng bảng đếm nguyên tử hai vế, sai lần hai mở lời giải từng bước.</p>
+<div class="go"><a class="btn btn-accent" href="https://play.google.com/store/apps/details?id=com.boped.chemabc&amp;referrer=utm_source%3Dsite%26utm_campaign%3Dcan-bang-phuong-trinh"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5v11"/><path d="M7.5 10.5 12 15l4.5-4.5"/><path d="M4.5 15.5v2.5a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2v-2.5"/></svg>Tải trên Google Play</a><small>Android · không cần tài khoản · dùng offline</small></div>
 </aside>
 </div></main>
 <footer class="foot"><div class="wrap">

@@ -1207,11 +1207,11 @@
       "id": "atomic-mass",
       "vi": {
         "term": "Khối lượng nguyên tử",
-        "def": "Khối lượng nguyên tử của một nguyên tố, tính bằng amu (1 amu bằng 1/12 khối lượng một nguyên tử carbon-12). Đây là khối lượng trung bình của các nguyên tử nguyên tố đó có trong tự nhiên, nên có thể là số thập phân, như Cl là 35,5."
+        "def": "Khối lượng một nguyên tử của nguyên tố, tính bằng amu (1 amu bằng 1/12 khối lượng một nguyên tử carbon-12). Vì là giá trị trung bình trong tự nhiên nên có thể là số thập phân, như Cl là 35,5."
       },
       "en": {
         "term": "Atomic mass",
-        "def": "The mass of an atom of an element, measured in amu (1 amu is 1/12 of the mass of one carbon-12 atom). It is the average mass of the element's atoms found in nature, so it can be a decimal, like 35.5 for Cl."
+        "def": "The mass of an atom of an element, in amu (1 amu is 1/12 the mass of a carbon-12 atom). Because it averages natural atoms, it can be a decimal, like 35.5 for Cl."
       },
       "related": [
         "atom",
@@ -1242,7 +1242,7 @@
       },
       "en": {
         "term": "Valence rule",
-        "def": "In a compound AxBy, subscript x times the valence of A equals subscript y times the valence of B; in Al2O3, 2 × 3 = 3 × 2. To write a formula, divide the lowest common multiple of the two valences by each valence to get the subscripts."
+        "def": "In AxBy, subscript x times the valence of A equals subscript y times the valence of B; in Al2O3, 2 × 3 = 3 × 2. Divide the least common multiple of both valences by each valence to get the subscripts."
       },
       "related": [
         "valence",
@@ -1379,11 +1379,11 @@
       "id": "balancing-equation",
       "vi": {
         "term": "Cân bằng phương trình",
-        "def": "Chọn hệ số đặt trước các công thức để số nguyên tử của mỗi nguyên tố ở hai bên bằng nhau. Bạn chỉ đổi hệ số, còn chỉ số trong công thức phải giữ nguyên."
+        "def": "Chọn hệ số đặt trước các công thức để số nguyên tử mỗi nguyên tố ở hai bên bằng nhau. Chỉ đổi hệ số, giữ nguyên chỉ số trong công thức."
       },
       "en": {
         "term": "Balancing an equation",
-        "def": "Choosing coefficients to put in front of the formulas so that each element has the same number of atoms on both sides. Only the coefficients change; the subscripts inside each formula stay as they are."
+        "def": "Choosing coefficients before formulas so each element has the same atom count on both sides. Change only coefficients; never change subscripts."
       },
       "related": [
         "coefficient",
@@ -1416,7 +1416,7 @@
       },
       "en": {
         "term": "Catalyst",
-        "def": "A substance that makes a reaction go faster and is still there, unchanged, when the reaction is over. For example, MnO2 makes H2O2 break down faster."
+        "def": "A substance that speeds up a reaction without being consumed. For example, MnO2 speeds up the breakdown of H2O2."
       },
       "related": [
         "reaction-conditions"
@@ -1426,11 +1426,11 @@
       "id": "concentrated",
       "vi": {
         "term": "Đặc (dung dịch đặc)",
-        "def": "Dung dịch có nhiều chất tan trong ít nước, như H2SO4 đặc. Acid đặc và acid loãng có thể cho sản phẩm khác nhau, nên phương trình phải ghi rõ dùng loại nào."
+        "def": "Dung dịch có tỉ lệ chất tan cao, như H2SO4 đặc. Acid đặc và loãng có thể cho sản phẩm khác nhau nên phương trình phải ghi rõ."
       },
       "en": {
         "term": "Concentrated",
-        "def": "A solution with a lot of dissolved substance in little water, such as concentrated H2SO4. A concentrated acid and a dilute one can give different products, so the equation must say which."
+        "def": "A solution with a high share of dissolved solute, like concentrated H2SO4. Concentrated and dilute acids can give different products, so equations state which is used."
       },
       "related": [
         "dilute",
@@ -1441,11 +1441,11 @@
       "id": "dilute",
       "vi": {
         "term": "Loãng (dung dịch loãng)",
-        "def": "Dung dịch có ít chất tan trong nhiều nước, như HCl loãng. Cu không tác dụng với H2SO4 loãng nhưng tác dụng được với H2SO4 đặc, nóng."
+        "def": "Dung dịch có tỉ lệ chất tan thấp, như HCl loãng. Cu không tác dụng với H2SO4 loãng nhưng phản ứng với H2SO4 đặc, nóng."
       },
       "en": {
         "term": "Dilute",
-        "def": "A solution with only a little dissolved substance in a lot of water, such as dilute HCl. Cu does not react with dilute H2SO4 but does react with hot, concentrated H2SO4."
+        "def": "A solution with a low share of dissolved solute, like dilute HCl. Cu does not react with dilute H2SO4, but reacts with hot, concentrated H2SO4."
       },
       "related": [
         "concentrated",
@@ -1490,7 +1490,7 @@
       },
       "en": {
         "term": "Single replacement reaction",
-        "def": "A reaction between an element and a compound in which the element's atoms take the place of another element's atoms in the compound. Example: Fe + CuSO4 → FeSO4 + Cu."
+        "def": "A reaction where one element replaces another in a compound. Example: Fe + CuSO4 → FeSO4 + Cu."
       },
       "related": [
         "double-replacement-reaction",
@@ -1591,7 +1591,7 @@
       },
       "en": {
         "term": "Reducing agent",
-        "def": "The substance that gives away electrons in a redox reaction, so the oxidation number of one of its elements goes up. In Zn + CuSO4 → ZnSO4 + Cu, Zn is the reducing agent (0 → +2)."
+        "def": "The substance that loses electrons in a redox reaction, raising one element's oxidation number. In Zn + CuSO4 → ZnSO4 + Cu, Zn is the reducing agent (0 → +2)."
       },
       "related": [
         "oxidizing-agent",
@@ -1607,7 +1607,7 @@
       },
       "en": {
         "term": "Oxidizing agent",
-        "def": "The substance that takes electrons in a redox reaction, so the oxidation number of one of its elements goes down. In Zn + CuSO4 → ZnSO4 + Cu, CuSO4 is the oxidizing agent (Cu: +2 → 0)."
+        "def": "The substance that gains electrons in a redox reaction, lowering one element's oxidation number. In Zn + CuSO4 → ZnSO4 + Cu, CuSO4 is the oxidizing agent (Cu: +2 → 0)."
       },
       "related": [
         "reducing-agent",
@@ -1651,11 +1651,11 @@
       "id": "electron-balance",
       "vi": {
         "term": "Phương pháp thăng bằng electron",
-        "def": "Cách cân bằng phản ứng oxi hóa khử dựa vào việc tổng số electron chất khử nhường bằng tổng số electron chất oxi hóa nhận. Bạn tìm bội chung nhỏ nhất của hai số electron rồi suy ra hệ số."
+        "def": "Cách cân bằng phản ứng oxi hóa khử sao cho tổng electron chất khử nhường bằng tổng electron chất oxi hóa nhận. Tìm bội chung nhỏ nhất của hai số electron đó để suy ra hệ số."
       },
       "en": {
         "term": "Electron balance method",
-        "def": "A way to balance a redox equation using the rule that the reducing agent gives away as many electrons as the oxidizing agent takes. Find the lowest common multiple of the two electron numbers, then work out the coefficients from it."
+        "def": "Balancing a redox equation by making electrons lost equal electrons gained. Find the least common multiple of both electron counts to get the coefficients."
       },
       "related": [
         "redox-reaction",
@@ -1671,7 +1671,7 @@
       },
       "en": {
         "term": "Medium-providing substance",
-        "def": "A reactant in a redox reaction that makes the mixture acidic or basic while its own elements keep their oxidation numbers, like H2SO4 in KMnO4 + FeSO4 + H2SO4. Concentrated HCl reacting with KMnO4 is both a reducing agent and a medium-providing substance."
+        "def": "A reactant that provides an acidic or basic medium in a redox reaction without changing its own oxidation states, like H2SO4 with KMnO4 and FeSO4. Concentrated HCl with KMnO4 acts as both reducing agent and medium."
       },
       "related": [
         "redox-reaction",
@@ -1701,7 +1701,7 @@
       },
       "en": {
         "term": "Polyatomic ion",
-        "def": "A few atoms bonded tightly together that move as one unit and carry a charge, like SO4²⁻ or OH⁻. Its valence equals the size of its charge: SO4 has valence 2 and OH has valence 1."
+        "def": "Two or more atoms bonded tightly as one charged unit, like SO4²⁻ or OH⁻. Its valence equals the magnitude of its charge: 2 for SO4, 1 for OH."
       },
       "related": [
         "valence",
@@ -1748,7 +1748,7 @@
       },
       "en": {
         "term": "Acid",
-        "def": "A compound that gives H⁺ ions when it dissolves in water, such as HCl, H2SO4 and HNO3. Acid solutions turn blue litmus red."
+        "def": "A compound that releases H⁺ ions in water, such as HCl, H2SO4, and HNO3. Acid solutions turn blue litmus red."
       },
       "related": [
         "base",
@@ -1764,7 +1764,7 @@
       },
       "en": {
         "term": "Base",
-        "def": "A compound that usually has a metal atom joined to OH (hydroxide) groups. A base that dissolves in water gives OH⁻ ions, as NaOH, KOH and Ca(OH)2 do."
+        "def": "A compound usually made of a metal and OH (hydroxide) groups. Soluble bases release OH⁻ ions in water, like NaOH, KOH, and Ca(OH)2."
       },
       "related": [
         "acid",
@@ -1811,7 +1811,7 @@
       },
       "en": {
         "term": "Metal",
-        "def": "An element whose pure form is shiny and conducts electricity and heat well, such as Fe, Cu and Al. In reactions, metal atoms usually give away electrons."
+        "def": "An element whose pure form is shiny and conducts heat and electricity well, like Fe, Cu, and Al. In reactions, metal atoms usually lose electrons."
       },
       "related": [
         "non-metal",
@@ -1874,7 +1874,7 @@
       },
       "en": {
         "term": "Mole",
-        "def": "An amount of substance that contains about 6.022 × 10²³ particles (atoms or molecules). The mass of 1 mole in grams has the same value as the atomic or molecular mass: 1 mol of H2O weighs 18 g."
+        "def": "An amount of substance holding about 6.022 × 10²³ particles (atoms or molecules). One mole in grams matches the atomic or molecular mass: 1 mol of H2O has a mass of 18 g."
       },
       "related": [
         "atomic-mass"
@@ -1884,11 +1884,11 @@
       "id": "metalloid",
       "vi": {
         "term": "Á kim",
-        "def": "Nguyên tố có tính chất nằm giữa kim loại và phi kim, như boron (B) và silicon (Si). Silicon có ánh kim, dẫn điện kém hơn kim loại và là chất bán dẫn, nên được dùng làm chip điện tử."
+        "def": "Nguyên tố có tính chất giữa kim loại và phi kim, như boron (B) và silicon (Si). Silicon có ánh kim, dẫn điện kém hơn kim loại và là chất bán dẫn, dùng làm chip điện tử."
       },
       "en": {
         "term": "Metalloid",
-        "def": "An element with properties between a metal and a non-metal, such as boron (B) and silicon (Si). Silicon is shiny like a metal but conducts electricity less well. It is a semiconductor, which is why it is used in computer chips."
+        "def": "An element with properties between a metal and a non-metal, like boron (B) and silicon (Si). Silicon is shiny like a metal and works as a semiconductor, so it is used in computer chips."
       },
       "related": [
         "metal",
@@ -1904,7 +1904,7 @@
       },
       "en": {
         "term": "Gas",
-        "def": "A substance in the gas state: its particles are far apart and move freely, so a gas has no shape of its own and fills any container it is in. Oxygen O2 and nitrogen N2 in the air are gases."
+        "def": "A substance in the gas state: its particles are far apart and move freely, so it has no fixed shape and fills its container. O2 and N2 in air are gases."
       },
       "related": [
         "molecule",
@@ -6996,7 +6996,7 @@
       "source": "",
       "note": {
         "vi": "Nung trong không khí thì Fe(OH)₂ bị oxi hóa, nên sản phẩm là Fe₂O₃. FeO chỉ tạo thành khi nung không có không khí.",
-        "en": "Heated in air, Fe(OH)₂ is oxidised, so the product is Fe₂O₃. FeO forms only when it is heated without air."
+        "en": "Heated in air, Fe(OH)₂ is oxidized to Fe₂O₃. FeO forms only when heated without air."
       },
       "tags": {
         "speciesCount": 3,
@@ -8270,7 +8270,7 @@
       "source": "",
       "note": {
         "vi": "Đồng không đẩy được H₂ ra khỏi acid, nhưng đẩy được bạc ra khỏi muối vì đồng hoạt động mạnh hơn bạc.",
-        "en": "Copper cannot release H₂ from acids, but it does push silver out of its salt because copper is more reactive than silver."
+        "en": "Copper cannot release H₂ from acids, but it displaces silver from its salts because copper is more reactive."
       },
       "tags": {
         "speciesCount": 4,
@@ -10480,8 +10480,8 @@
       ],
       "source": "",
       "note": {
-        "vi": "Al₂O₃ lưỡng tính: tan được trong cả acid lẫn kiềm. Trong dung dịch kiềm, sản phẩm là Na[Al(OH)₄]; tài liệu cũ viết gọn là NaAlO₂.",
-        "en": "Al₂O₃ is amphoteric: it dissolves in both acids and alkalis. In alkaline solution the product is Na[Al(OH)₄]; older books shorten it to NaAlO₂."
+        "vi": "Al₂O₃ lưỡng tính: tan được trong cả acid lẫn kiềm. Trong dung dịch kiềm, sản phẩm là Na[Al(OH)₄]; cách viết cũ ghi gọn là NaAlO₂.",
+        "en": "Al₂O₃ is amphoteric: it dissolves in both acids and alkalis. In alkaline solution the product is Na[Al(OH)₄]; older notation writes it as NaAlO₂."
       },
       "tags": {
         "speciesCount": 4,
@@ -10900,8 +10900,8 @@
       ],
       "source": "",
       "note": {
-        "vi": "Kiềm hòa tan lớp Al₂O₃ bảo vệ, sau đó nhôm khử nước và giải phóng H₂. Tài liệu cũ viết gọn Na[Al(OH)₄] là NaAlO₂.",
-        "en": "The alkali dissolves the protective Al₂O₃ layer, and then aluminium reduces water, releasing H₂. Older books shorten Na[Al(OH)₄] to NaAlO₂."
+        "vi": "Kiềm hòa tan lớp Al₂O₃ bảo vệ, sau đó nhôm khử nước và giải phóng H₂. Cách viết cũ ghi gọn Na[Al(OH)₄] là NaAlO₂.",
+        "en": "The alkali dissolves the protective Al₂O₃ layer, and then aluminum reduces water, releasing H₂. Older notation writes Na[Al(OH)₄] as NaAlO₂."
       },
       "tags": {
         "speciesCount": 5,
@@ -14044,8 +14044,8 @@
       },
       "source": "",
       "note": {
-        "vi": "Tài liệu cũ viết gọn Na[Al(OH)₄] là NaAlO₂.",
-        "en": "Older books shorten Na[Al(OH)₄] to NaAlO₂."
+        "vi": "Cách viết cũ ghi gọn Na[Al(OH)₄] là NaAlO₂.",
+        "en": "Older notation writes Na[Al(OH)₄] as NaAlO₂."
       },
       "tags": {
         "speciesCount": 4,
@@ -14292,8 +14292,8 @@
       },
       "source": "",
       "note": {
-        "vi": "HNO₃ vừa là chất oxi hóa vừa là môi trường: 2 phân tử bị khử thành NO, 6 phân tử còn lại đi vào muối Cu(NO₃)₂.",
-        "en": "HNO₃ is both the oxidizing agent and the medium: 2 molecules are reduced to NO, and the other 6 end up in the salt Cu(NO₃)₂."
+        "vi": "HNO₃ vừa là chất oxi hóa vừa là môi trường: trong 8 HNO₃ có 2 phần bị khử thành NO, 6 phần tạo muối Cu(NO₃)₂.",
+        "en": "HNO₃ is both oxidizing agent and medium: 2 of the 8 HNO₃ are reduced to NO, and 6 form Cu(NO₃)₂."
       },
       "tags": {
         "speciesCount": 5,
@@ -15191,7 +15191,7 @@
       "source": "",
       "note": {
         "vi": "HI có tính khử mạnh nên khử S⁺⁶ xuống tận S⁻² (H₂S), còn HBr chỉ khử đến SO₂.",
-        "en": "HI is a strong reducing agent and takes S⁺⁶ all the way down to S⁻² (H₂S); HBr only gets it to SO₂."
+        "en": "HI is a strong reducing agent and takes S(+6) all the way down to S(−2) (H₂S); HBr only gets it to SO₂."
       },
       "tags": {
         "speciesCount": 5,
@@ -15436,8 +15436,8 @@
       },
       "source": "",
       "note": {
-        "vi": "CaOCl₂ (clorua vôi) có hai nguyên tử Cl khác nhau: một Cl⁻ (−1) và một Cl trong nhóm OCl (+1).",
-        "en": "CaOCl₂ (bleaching powder) holds two different Cl atoms: a Cl⁻ (−1) and the Cl in the OCl group (+1)."
+        "vi": "CaOCl₂ (clorua vôi) có Cl ở hai số oxi hóa: −1 trong Cl⁻ và +1 trong nhóm ClO⁻.",
+        "en": "CaOCl₂ (bleaching powder) has Cl in two oxidation states: −1 in Cl⁻ and +1 in ClO⁻."
       },
       "tags": {
         "speciesCount": 4,
@@ -15681,7 +15681,7 @@
       "source": "",
       "note": {
         "vi": "Không có MnO₂ xúc tác thì KClO₃ tự oxi hóa khử: Cl⁺⁵ vừa lên +7 vừa xuống −1.",
-        "en": "Without an MnO₂ catalyst, KClO₃ oxidizes and reduces itself: Cl⁺⁵ goes both up to +7 and down to −1."
+        "en": "Without an MnO₂ catalyst, KClO₃ oxidizes and reduces itself: Cl(+5) goes both up to +7 and down to −1."
       },
       "tags": {
         "speciesCount": 3,
@@ -15755,7 +15755,7 @@
       "source": "",
       "note": {
         "vi": "NH₃ là chất khử: N⁻³ lên N₂ (0), còn CuO màu đen bị khử thành Cu màu đỏ.",
-        "en": "NH₃ is the reducing agent: N⁻³ goes up to N₂ (0), and black CuO is reduced to red copper."
+        "en": "NH₃ is the reducing agent: N(−3) goes up to N₂ (0), and black CuO is reduced to red copper."
       },
       "tags": {
         "speciesCount": 5,
@@ -15862,7 +15862,7 @@
       "source": "",
       "note": {
         "vi": "NO₂ tự oxi hóa khử: N⁺⁴ vừa lên +5 (HNO₃) vừa xuống +2 (NO).",
-        "en": "NO₂ oxidizes and reduces itself: N⁺⁴ goes both up to +5 (HNO₃) and down to +2 (NO)."
+        "en": "NO₂ oxidizes and reduces itself: N(+4) goes both up to +5 (HNO₃) and down to +2 (NO)."
       },
       "tags": {
         "speciesCount": 4,
@@ -16008,7 +16008,7 @@
       "source": "",
       "note": {
         "vi": "Phòng thí nghiệm điều chế N₂ bằng phản ứng này: N⁺³ trong NaNO₂ và N⁻³ trong NH₄Cl cùng về N₂ (0).",
-        "en": "Labs make N₂ with this reaction: the N⁺³ in NaNO₂ and the N⁻³ in NH₄Cl both end up as N₂ (0)."
+        "en": "Labs make N₂ with this reaction: the N(+3) in NaNO₂ and the N(−3) in NH₄Cl both end up as N₂ (0)."
       },
       "tags": {
         "speciesCount": 5,
@@ -16050,7 +16050,7 @@
       "source": "",
       "note": {
         "vi": "SiO₂ không đổi số oxi hóa: nó chỉ kết hợp với calcium thành xỉ CaSiO₃. Chất oxi hóa là P⁺⁵, chất khử là C.",
-        "en": "SiO₂ does not change oxidation state: it only takes up the calcium as CaSiO₃ slag. P⁺⁵ is the oxidizing agent and C the reducing agent."
+        "en": "SiO₂ does not change oxidation state: it only takes up the calcium as CaSiO₃ slag. P(+5) is the oxidizing agent and C the reducing agent."
       },
       "tags": {
         "speciesCount": 6,
@@ -16312,7 +16312,7 @@
       "source": "",
       "note": {
         "vi": "Trong môi trường trung tính, Mn⁺⁷ chỉ xuống +4 (kết tủa MnO₂ màu nâu đen); trong acid, Mn⁺⁷ xuống +2.",
-        "en": "In a neutral solution, Mn⁺⁷ only goes down to +4 (a dark brown MnO₂ precipitate); in acid, Mn⁺⁷ goes down to +2."
+        "en": "In a neutral solution, Mn(+7) only goes down to +4 (a dark brown MnO₂ precipitate); in acid, Mn(+7) goes down to +2."
       },
       "tags": {
         "speciesCount": 6,
@@ -16503,7 +16503,7 @@
       "source": "",
       "note": {
         "vi": "Trong H₂O₂, oxygen có số oxi hóa −1. Ở đây O⁻¹ giảm xuống −2.",
-        "en": "In H₂O₂, oxygen has oxidation state −1. Here O⁻¹ goes down to −2."
+        "en": "In H₂O₂, oxygen has oxidation state −1. Here O(−1) goes down to −2."
       },
       "tags": {
         "speciesCount": 4,
@@ -16718,7 +16718,7 @@
       "source": "",
       "note": {
         "vi": "Phản ứng xảy ra khi ắc quy chì phóng điện: Pb (0) và PbO₂ (+4) cùng về Pb⁺² trong PbSO₄.",
-        "en": "The reaction takes place when a lead-acid battery discharges: Pb (0) and PbO₂ (+4) both end up as Pb⁺² in PbSO₄."
+        "en": "The reaction takes place when a lead-acid battery discharges: Pb (0) and PbO₂ (+4) both end up as Pb(+2) in PbSO₄."
       },
       "tags": {
         "speciesCount": 5,
@@ -16756,7 +16756,7 @@
       "source": "",
       "note": {
         "vi": "Nung trong không khí thì O₂ oxi hóa Fe⁺² lên Fe⁺³, nên sản phẩm là Fe₂O₃.",
-        "en": "When FeCO₃ is heated in air, O₂ oxidizes Fe⁺² to Fe⁺³, so the product is Fe₂O₃."
+        "en": "When FeCO₃ is heated in air, O₂ oxidizes Fe(+2) to Fe(+3), so the product is Fe₂O₃."
       },
       "tags": {
         "speciesCount": 4,
@@ -16873,8 +16873,8 @@
       },
       "source": "",
       "note": {
-        "vi": "Trong FeS₂, S có số oxi hóa −1 (ion S₂²⁻) và Fe là +2. Tính gộp cả phân tử thì mỗi FeS₂ nhường 11e.",
-        "en": "In FeS₂, sulfur is −1 (the S₂²⁻ ion) and iron is +2. Counting the whole formula at once, each FeS₂ gives up 11 e."
+        "vi": "Trong FeS₂, S có số oxi hóa −1 (ion S₂²⁻) và Fe là +2. Tính gộp cả công thức, mỗi FeS₂ nhường 11e.",
+        "en": "In FeS₂, sulfur is −1 (the S₂²⁻ ion) and iron is +2. Counting the whole formula at once, each FeS₂ gives up 11e⁻."
       },
       "tags": {
         "speciesCount": 4,
@@ -16950,7 +16950,7 @@
       "source": "",
       "note": {
         "vi": "Bước đầu khi điều chế KMnO₄ từ MnO₂: Mn⁺⁴ lên +6 trong K₂MnO₄ (màu lục), còn Cl⁺⁵ xuống −1.",
-        "en": "The first step in making KMnO₄ from MnO₂: Mn⁺⁴ goes up to +6 in green K₂MnO₄, and Cl⁺⁵ comes down to −1."
+        "en": "The first step in making KMnO₄ from MnO₂: Mn(+4) goes up to +6 in green K₂MnO₄, and Cl(+5) comes down to −1."
       },
       "tags": {
         "speciesCount": 6,
@@ -16998,7 +16998,7 @@
       "source": "",
       "note": {
         "vi": "Cả Fe và S đều nhường electron: mỗi FeS₂ nhường 1 + 2 × 7 = 15e.",
-        "en": "Both Fe and S give up electrons: each FeS₂ loses 1 + 2 × 7 = 15 e."
+        "en": "Both Fe and S give up electrons: each FeS₂ loses 1 + 2 × 7 = 15e⁻."
       },
       "tags": {
         "speciesCount": 6,
@@ -17160,7 +17160,7 @@
       "source": "",
       "note": {
         "vi": "Mỗi Cu₂S nhường 2 × 1 + 8 = 10e (Cu⁺¹ lên Cu⁺², S⁻² lên S⁺⁶).",
-        "en": "Each Cu₂S gives up 2 × 1 + 8 = 10 e (Cu⁺¹ up to Cu⁺², S⁻² up to S⁺⁶)."
+        "en": "Each Cu₂S gives up 2 × 1 + 8 = 10e⁻ (Cu(+1) up to Cu(+2), S(−2) up to S(+6))."
       },
       "tags": {
         "speciesCount": 6,
@@ -17240,7 +17240,7 @@
       "source": "",
       "note": {
         "vi": "Thuốc nổ đen có hai chất oxi hóa là KNO₃ (N⁺⁵ xuống 0) và S (0 xuống −2), chất khử là C.",
-        "en": "Black powder has two oxidizing agents, KNO₃ (N⁺⁵ down to 0) and S (0 down to −2), and one reducing agent, C."
+        "en": "Black powder has two oxidizing agents, KNO₃ (N(+5) down to 0) and S (0 down to −2), and one reducing agent, C."
       },
       "tags": {
         "speciesCount": 6,
@@ -17407,7 +17407,7 @@
       "source": "",
       "note": {
         "vi": "H₂SO₄ chỉ tạo môi trường acid, chất khử là Na₂SO₃ (S⁺⁴ lên S⁺⁶). Trong acid, Mn⁺⁷ xuống tận +2.",
-        "en": "H₂SO₄ only provides the acid medium; the reducing agent is Na₂SO₃ (S⁺⁴ up to S⁺⁶). In acid, Mn⁺⁷ goes all the way down to +2."
+        "en": "H₂SO₄ only provides the acid medium; the reducing agent is Na₂SO₃ (S(+4) up to S(+6)). In acid, Mn(+7) goes all the way down to +2."
       },
       "tags": {
         "speciesCount": 7,
@@ -17601,7 +17601,7 @@
       "source": "",
       "note": {
         "vi": "FeO chứa Fe⁺² nên còn tính khử: với HNO₃, Fe bị oxi hóa lên +3 chứ không chỉ tạo muối Fe(NO₃)₂.",
-        "en": "FeO contains Fe⁺², which can still be oxidized: HNO₃ takes it up to +3 instead of just forming Fe(NO₃)₂."
+        "en": "FeO contains Fe(+2), which can still be oxidized: HNO₃ takes it up to +3 instead of just forming Fe(NO₃)₂."
       },
       "tags": {
         "speciesCount": 5,
@@ -17641,7 +17641,7 @@
       "source": "",
       "note": {
         "vi": "Coi Fe₃O₄ là FeO·Fe₂O₃: chỉ một nguyên tử Fe⁺² nhường 1e, nên mỗi Fe₃O₄ nhường 1e (tính theo số oxi hóa trung bình +8/3 cũng ra như vậy).",
-        "en": "Think of Fe₃O₄ as FeO·Fe₂O₃: only the one Fe⁺² atom gives up 1 e, so each Fe₃O₄ loses 1 e (the average state +8/3 gives the same count)."
+        "en": "Think of Fe₃O₄ as FeO·Fe₂O₃: only the one Fe(+2) atom gives up 1e⁻, so each Fe₃O₄ loses 1e⁻ (the average state +8/3 gives the same count)."
       },
       "tags": {
         "speciesCount": 5,
@@ -17685,7 +17685,7 @@
       "source": "",
       "note": {
         "vi": "H₂SO₄ chỉ là môi trường: S giữ nguyên +6. Mỗi Fe nhường 1e, nhưng Fe₂(SO₄)₃ có 2 Fe nên hãy tính sắt theo từng cặp.",
-        "en": "H₂SO₄ is only the medium: S stays at +6. Each Fe gives up 1 e, but Fe₂(SO₄)₃ holds 2 Fe, so count the iron in pairs."
+        "en": "H₂SO₄ is only the medium: S stays at +6. Each Fe gives up 1e⁻, but Fe₂(SO₄)₃ holds 2 Fe, so count the iron in pairs."
       },
       "tags": {
         "speciesCount": 7,
@@ -17763,7 +17763,7 @@
       "source": "",
       "note": {
         "vi": "C giữ nguyên +4 trong CO₂, chỉ Fe⁺² nhường electron.",
-        "en": "Carbon stays at +4 in CO₂; only Fe⁺² gives up electrons."
+        "en": "Carbon stays at +4 in CO₂; only Fe(+2) gives up electrons."
       },
       "tags": {
         "speciesCount": 6,
@@ -17807,7 +17807,7 @@
       "source": "",
       "note": {
         "vi": "Mỗi Cr nhận 3e, mà K₂Cr₂O₇ có 2 Cr nên nhận 6e, đủ để oxi hóa 6 FeSO₄.",
-        "en": "Each Cr gains 3 e, and K₂Cr₂O₇ has 2 Cr, so it takes 6 e: enough to oxidize 6 FeSO₄."
+        "en": "Each Cr gains 3e⁻, and K₂Cr₂O₇ has 2 Cr, so it takes 6e⁻: enough to oxidize 6 FeSO₄."
       },
       "tags": {
         "speciesCount": 7,
@@ -18005,7 +18005,7 @@
       "source": "",
       "note": {
         "vi": "Cu₂O có 2 nguyên tử Cu⁺¹, nên mỗi Cu₂O nhường 2e.",
-        "en": "Cu₂O holds 2 Cu⁺¹ atoms, so each Cu₂O gives up 2 e."
+        "en": "Cu₂O has two Cu(+1) ions, so each Cu₂O loses 2e⁻."
       },
       "tags": {
         "speciesCount": 5,
@@ -18085,7 +18085,7 @@
       "source": "",
       "note": {
         "vi": "Trong môi trường kiềm, Cr⁺³ bị oxi hóa lên Cr⁺⁶ (ion CrO₄²⁻ màu vàng). Cl trong CrCl₃ giữ nguyên −1.",
-        "en": "In alkaline solution, Cr⁺³ is oxidized to Cr⁺⁶ (the yellow CrO₄²⁻ ion). The Cl in CrCl₃ stays at −1."
+        "en": "In alkaline solution, Cr(+3) is oxidized to Cr(+6) (the yellow CrO₄²⁻ ion). The Cl in CrCl₃ stays at −1."
       },
       "tags": {
         "speciesCount": 7,
@@ -18126,8 +18126,8 @@
       },
       "source": "",
       "note": {
-        "vi": "N⁺⁵ xuống tận −3 trong NH₃. Tài liệu cũ viết gọn Na[Al(OH)₄] là NaAlO₂.",
-        "en": "N⁺⁵ goes all the way down to −3 in NH₃. Older books shorten Na[Al(OH)₄] to NaAlO₂."
+        "vi": "N⁺⁵ xuống tận −3 trong NH₃. Cách viết cũ ghi gọn Na[Al(OH)₄] là NaAlO₂.",
+        "en": "N(+5) goes all the way down to −3 in NH₃. Older notation writes Na[Al(OH)₄] as NaAlO₂."
       },
       "tags": {
         "speciesCount": 6,
@@ -18167,7 +18167,7 @@
       "source": "",
       "note": {
         "vi": "Mn⁺⁶ vừa lên +7 (KMnO₄) vừa xuống +4 (MnO₂). CO₂ không đổi số oxi hóa, chỉ làm môi trường.",
-        "en": "Mn⁺⁶ goes up to +7 (KMnO₄) and down to +4 (MnO₂) at the same time. CO₂ keeps its oxidation states and only provides the medium."
+        "en": "Mn(+6) goes up to +7 (KMnO₄) and down to +4 (MnO₂) at the same time. CO₂ keeps its oxidation states and only provides the medium."
       },
       "tags": {
         "speciesCount": 5,
@@ -18211,7 +18211,7 @@
       "source": "",
       "note": {
         "vi": "Trong môi trường acid, ion NO₃⁻ oxi hóa như HNO₃ loãng: N⁺⁵ xuống +2 (NO).",
-        "en": "In acid, the NO₃⁻ ion oxidizes like dilute HNO₃: N⁺⁵ comes down to +2 (NO)."
+        "en": "In acid, the NO₃⁻ ion oxidizes like dilute HNO₃: N(+5) comes down to +2 (NO)."
       },
       "tags": {
         "speciesCount": 7,
@@ -18255,7 +18255,7 @@
       "source": "",
       "note": {
         "vi": "Với HCl loãng, Cr⁺⁶ chỉ oxi hóa Fe²⁺. Cl⁻ giữ nguyên −1 và đi vào KCl, CrCl₃, FeCl₃.",
-        "en": "In dilute HCl, Cr⁺⁶ oxidizes only Fe²⁺. Cl⁻ stays at −1 and ends up in KCl, CrCl₃ and FeCl₃."
+        "en": "In dilute HCl, Cr(+6) oxidizes only Fe²⁺. Cl⁻ stays at −1 and ends up in KCl, CrCl₃ and FeCl₃."
       },
       "tags": {
         "speciesCount": 7,
@@ -18296,8 +18296,8 @@
       },
       "source": "",
       "note": {
-        "vi": "Sản phẩm viết là Na₂[Zn(OH)₄]; tài liệu cũ viết gọn là Na₂ZnO₂.",
-        "en": "The product is written Na₂[Zn(OH)₄]; older books shorten it to Na₂ZnO₂."
+        "vi": "Sản phẩm viết là Na₂[Zn(OH)₄]; cách viết cũ ghi gọn là Na₂ZnO₂.",
+        "en": "The product is written Na₂[Zn(OH)₄]; older notation writes it as Na₂ZnO₂."
       },
       "tags": {
         "speciesCount": 6,
@@ -18339,7 +18339,7 @@
       "source": "",
       "note": {
         "vi": "Môi trường quyết định sản phẩm của KMnO₄: acid cho Mn²⁺, trung tính cho MnO₂, kiềm mạnh cho K₂MnO₄ (Mn⁺⁶).",
-        "en": "The medium decides what KMnO₄ turns into: Mn²⁺ in acid, MnO₂ in neutral solution, K₂MnO₄ (Mn⁺⁶) in strong alkali."
+        "en": "The medium decides what KMnO₄ turns into: Mn²⁺ in acid, MnO₂ in neutral solution, K₂MnO₄ (Mn(+6)) in strong alkali."
       },
       "tags": {
         "speciesCount": 6,
@@ -18379,7 +18379,7 @@
       "source": "",
       "note": {
         "vi": "Với kim loại hoạt động mạnh như Mg, S⁺⁶ có thể bị khử xuống tận S (0).",
-        "en": "With a reactive metal such as Mg, S⁺⁶ can be reduced all the way to S (0)."
+        "en": "With a reactive metal such as Mg, S(+6) can be reduced all the way to S (0)."
       },
       "tags": {
         "speciesCount": 5,
@@ -18461,7 +18461,7 @@
       "source": "",
       "note": {
         "vi": "I⁺⁵ và I⁻¹ cùng về I₂ (0): 1 KIO₃ nhận 5e, đúng bằng số electron 5 KI nhường.",
-        "en": "I⁺⁵ and I⁻¹ both end up as I₂ (0): 1 KIO₃ takes 5 e, exactly what 5 KI give up."
+        "en": "I(+5) and I(−1) both end up as I₂ (0): 1 KIO₃ takes 5e⁻, exactly what 5 KI give up."
       },
       "tags": {
         "speciesCount": 6,
@@ -18747,7 +18747,7 @@
       "source": "",
       "note": {
         "vi": "Cl⁺⁵ và Cl⁻¹ cùng về Cl₂ (0): 1 ClO₃⁻ nhận 5e, đúng bằng số electron của 5 Cl⁻.",
-        "en": "Cl⁺⁵ and Cl⁻¹ both end up as Cl₂ (0): 1 ClO₃⁻ takes 5 e, exactly what 5 Cl⁻ give up."
+        "en": "Cl(+5) and Cl(−1) both end up as Cl₂ (0): 1 ClO₃⁻ takes 5e⁻, exactly what 5 Cl⁻ give up."
       },
       "tags": {
         "speciesCount": 5,
@@ -18784,7 +18784,7 @@
       ],
       "source": "",
       "note": {
-        "vi": "Ở đây H⁺ là sản phẩm, nên H₂O đứng bên trái: dung dịch chua dần khi phản ứng xảy ra.",
+        "vi": "Ở đây H⁺ là sản phẩm, nên H₂O đứng bên trái: dung dịch có tính acid tăng dần.",
         "en": "Here H⁺ is a product, so H₂O goes on the left: the solution becomes more acidic as it reacts."
       },
       "tags": {
@@ -18827,7 +18827,7 @@
       "source": "",
       "note": {
         "vi": "Trong kiềm mạnh, Al khử NO₃⁻ xuống tận NH₃ (N⁺⁵ xuống N⁻³, nhận 8e).",
-        "en": "In strong alkali, Al reduces NO₃⁻ all the way to NH₃ (N⁺⁵ down to N⁻³, a gain of 8 e)."
+        "en": "In strong alkali, Al reduces NO₃⁻ all the way to NH₃ (N(+5) down to N(−3), a gain of 8e⁻)."
       },
       "tags": {
         "speciesCount": 6,
@@ -20605,8 +20605,8 @@
           "en": "Hydrogen is in every water molecule and in almost every compound in living things."
         },
         "why": {
-          "vi": "Hydrogen có nguyên tử nhẹ nhất, chỉ gồm 1 proton và 1 electron.",
-          "en": "Hydrogen has the lightest atom of all: one proton and one electron."
+          "vi": "Hydrogen là nguyên tử nhẹ nhất: phần lớn chỉ có 1 proton và 1 electron.",
+          "en": "Hydrogen is the lightest atom; most have just 1 proton and 1 electron."
         },
         "mistake": {
           "vi": "Khí hydrogen là các phân tử H₂ (hai nguyên tử H), không phải nguyên tử H đứng riêng.",
@@ -20688,7 +20688,7 @@
         },
         "mistake": {
           "vi": "Không có nguyên tố nào ký hiệu L. Lithium viết là Li, chữ i viết thường.",
-          "en": "No element has the symbol L. Lithium is Li, with a small i."
+          "en": "No element has the symbol L. Lithium is Li, with a lowercase i."
         },
         "question": {
           "ask": {
@@ -20836,11 +20836,11 @@
         },
         "where": {
           "vi": "Nitrogen chiếm khoảng 78% không khí, có trong mọi protein và trong phân đạm.",
-          "en": "Nitrogen makes up about 78% of the air and is part of every protein and nitrogen fertiliser."
+          "en": "Nitrogen makes up about 78% of air and is in every protein and nitrogen fertilizer."
         },
         "why": {
           "vi": "Cây cần nitrogen để tạo protein và chất diệp lục, nên phân đạm giúp cây lớn nhanh.",
-          "en": "Plants need nitrogen to build proteins and chlorophyll, so nitrogen fertiliser speeds their growth."
+          "en": "Plants need nitrogen for proteins and chlorophyll, so nitrogen fertilizer helps them grow."
         },
         "mistake": {
           "vi": "N và Na dễ nhầm. N là nitrogen, còn Na là sodium.",
@@ -20961,7 +20961,7 @@
         },
         "mistake": {
           "vi": "Không phải đèn neon nào cũng có khí Ne. Ne chỉ cho ánh đỏ cam, màu khác do khí khác.",
-          "en": "Not every 'neon' sign holds neon. Ne gives only the orange-red, and other colours come from other gases."
+          "en": "Not every neon sign holds Ne. Ne glows orange-red, while other colors come from other gases."
         },
         "question": {
           "ask": {
@@ -21031,7 +21031,7 @@
         },
         "where": {
           "vi": "Magnesium có trong pháo sáng, và ở tâm mỗi phân tử chất diệp lục của lá cây.",
-          "en": "Magnesium is in flares, and at the centre of every chlorophyll molecule in leaves."
+          "en": "Magnesium is in flares and at the center of every chlorophyll molecule in leaves."
         },
         "why": {
           "vi": "Magnesium cháy tỏa nhiều nhiệt, cho ánh sáng trắng chói.",
@@ -21117,7 +21117,7 @@
         },
         "mistake": {
           "vi": "Silicon (Si) khác silicone, loại vật liệu dẻo dùng làm khuôn bánh.",
-          "en": "Silicon (Si) is not silicone, the rubbery material used for baking moulds."
+          "en": "Silicon (Si) is not silicone, the flexible material used for baking molds."
         },
         "question": {
           "ask": {
@@ -21187,11 +21187,11 @@
         },
         "where": {
           "vi": "Sulfur là tinh thể vàng quanh miệng núi lửa, còn dùng làm lốp xe và sulfuric acid.",
-          "en": "Sulfur forms yellow crystals around volcanic vents and is used for tyres and sulfuric acid."
+          "en": "Sulfur forms yellow crystals near volcanic vents and is used in tires and sulfuric acid."
         },
         "why": {
           "vi": "Sulfur nối các chuỗi cao su với nhau, nên lốp xe vừa bền vừa đàn hồi.",
-          "en": "Sulfur links rubber chains together, which makes tyres tough and springy."
+          "en": "Sulfur links rubber chains together, making tires tough and springy."
         },
         "mistake": {
           "vi": "Ký hiệu của sulfur là S, không phải Su. Còn Si là silicon.",
@@ -21230,7 +21230,7 @@
         },
         "why": {
           "vi": "Chlorine là chất oxi hóa mạnh, diệt vi khuẩn trong nước.",
-          "en": "Chlorine is a strong oxidiser that kills bacteria in water."
+          "en": "Chlorine is a strong oxidizer that kills bacteria in water."
         },
         "mistake": {
           "vi": "Khí chlorine Cl₂ rất độc, còn ion Cl⁻ trong muối ăn thì không. Cùng nguyên tố, khác chất.",
@@ -21265,7 +21265,7 @@
         },
         "where": {
           "vi": "Argon chiếm gần 1% không khí, có trong bóng đèn sợi đốt và giữa hai lớp kính cách nhiệt.",
-          "en": "Argon is almost 1% of the air and fills old-style light bulbs and the gap in double glazing."
+          "en": "Argon is nearly 1% of air and fills filament light bulbs and double-pane windows."
         },
         "why": {
           "vi": "Argon là khí hiếm, không phản ứng, nên dây tóc nóng sáng trong bóng đèn không bị cháy.",
@@ -21304,7 +21304,7 @@
         },
         "where": {
           "vi": "Potassium có nhiều trong chuối, khoai tây và trong nhiều loại phân bón.",
-          "en": "Potassium is found in bananas, potatoes and many fertilisers."
+          "en": "Potassium is found in bananas, potatoes, and many fertilizers."
         },
         "why": {
           "vi": "Ion K⁺ giúp dây thần kinh và cơ hoạt động, còn cây cần nó để ra hoa, kết quả.",
@@ -21390,8 +21390,8 @@
           "en": "Salt draws water out of microbes, so salted meat and fish keep for a long time."
         },
         "mistake": {
-          "vi": "Hay bị viết thành NaCl₂. Na⁺ và Cl⁻ đều mang điện tích 1 nên ghép một với một: NaCl.",
-          "en": "It is often written NaCl₂. Na⁺ and Cl⁻ each carry one charge, so they pair one to one: NaCl."
+          "vi": "Hay bị viết nhầm thành NaCl₂. Na⁺ (+1) và Cl⁻ (−1) ghép 1:1 nên viết NaCl.",
+          "en": "Often miswritten as NaCl₂. Na⁺ (+1) and Cl⁻ (−1) pair 1 to 1, giving NaCl."
         },
         "question": {
           "ask": {
@@ -21623,7 +21623,7 @@
         "pic": "kitchen-co2",
         "where": {
           "vi": "Bọt khí CO₂ trong nước ngọt có ga và nước khoáng có ga.",
-          "en": "The CO₂ bubbles in fizzy drinks and sparkling water."
+          "en": "The CO₂ bubbles in sodas and sparkling water."
         },
         "why": {
           "vi": "CO₂ tan nhiều hơn khi bị nén, nên mở nắp chai là áp suất giảm, khí thoát ra thành bọt.",
@@ -21662,7 +21662,7 @@
         },
         "pic": "body-o2",
         "where": {
-          "vi": "Khí O₂ chiếm khoảng 21% thể tích không khí ta hít vào.",
+          "vi": "Khí O₂ chiếm khoảng 21% thể tích không khí hít vào.",
           "en": "O₂ is about 21% of the air you breathe in, by volume."
         },
         "why": {
@@ -21675,7 +21675,7 @@
         },
         "question": {
           "ask": {
-            "vi": "Khí oxygen ta hít vào có công thức nào?",
+            "vi": "Khí oxygen hít vào có công thức nào?",
             "en": "What is the formula of the oxygen gas you breathe in?"
           },
           "answer": "O2",
@@ -21870,8 +21870,8 @@
           "en": "In bone, calcium phosphate forms hard, barely soluble hydroxyapatite crystals woven into collagen."
         },
         "mistake": {
-          "vi": "Bài tập hay ghi khoáng xương là Ca₃(PO₄)₂. Xương thật chứa hydroxyapatite, không phải CaCO₃ như vỏ trứng.",
-          "en": "Exercises often write bone mineral as Ca₃(PO₄)₂. Real bone holds hydroxyapatite, not CaCO₃ like eggshell."
+          "vi": "Khoáng xương hay viết gọn là Ca₃(PO₄)₂; thực tế là hydroxyapatite, không phải CaCO₃ như vỏ trứng.",
+          "en": "Bone mineral is often written as Ca₃(PO₄)₂; real bone is hydroxyapatite, not CaCO₃ like eggshell."
         },
         "question": {
           "ask": {
@@ -21907,7 +21907,7 @@
         },
         "why": {
           "vi": "Gặp cả oxygen lẫn nước, Fe bị oxi hóa dần thành Fe₂O₃ ngậm nước.",
-          "en": "Iron slowly oxidises when it meets both oxygen and water, forming hydrated iron(III) oxide."
+          "en": "Iron slowly oxidizes in oxygen and water, forming hydrated iron(III) oxide."
         },
         "mistake": {
           "vi": "Gỉ không che cho sắt như lớp oxide trên aluminium. Fe₂O₃ xốp và dễ bong, nên gỉ ăn sâu dần.",
@@ -22027,7 +22027,7 @@
         },
         "why": {
           "vi": "NaClO là chất oxi hóa mạnh, phá vỡ vết màu và diệt vi khuẩn, nên vừa tẩy trắng vừa khử trùng.",
-          "en": "NaClO is a strong oxidiser that breaks down stains and kills germs, so it whitens and disinfects."
+          "en": "NaClO is a strong oxidizer that breaks down stains and kills germs, so it bleaches and disinfects."
         },
         "mistake": {
           "vi": "Trộn các chất tẩy không làm sạch hơn. NaClO gặp chất tẩy có acid hay ammonia sẽ sinh khí độc.",
@@ -22103,7 +22103,7 @@
         "pic": "home-h2so4",
         "where": {
           "vi": "H₂SO₄ loãng là dung dịch trong ắc quy chì của xe máy, ô tô.",
-          "en": "Dilute H₂SO₄ is the liquid inside the lead-acid battery of a car or motorbike."
+          "en": "Dilute H₂SO₄ is the liquid inside a car or motorcycle lead-acid battery."
         },
         "why": {
           "vi": "H₂SO₄ phản ứng với các bản cực chì trong ắc quy, và phản ứng đó tạo ra dòng điện.",

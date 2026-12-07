@@ -350,21 +350,21 @@ body.share { min-height: 100vh; min-height: 100dvh; display: flex; flex-directio
 </div></header>
 <main id="main"><div class="band"><div class="wrap read">
 <h1>Balancing chemical equations</h1>
-<img class="mascot" src="../../static/img/bebinh-explain.webp" width="132" height="132" alt="Bé Bình, the flask who teaches in ChemABC">
-<p class="lede">Count the atoms on each side, then choose coefficients until both sides match. The examples go from simple to redox and are worked step by step, the way Bé Bình explains them in the app.</p>
+<img class="mascot" src="../../static/img/bebinh-explain.webp" width="132" height="132" alt="Bé Bình, the flask tutor in ChemABC">
+<p class="lede">Count the atoms on each side, then pick coefficients until both sides match. The examples go from simple to redox and are worked step by step, the way Bé Bình walks through them in the app.</p>
 </div><div class="wave" aria-hidden="true"><svg viewBox="0 0 1200 40" preserveAspectRatio="none"><path class="back" d="M0 16 C 100 2, 200 2, 300 16 S 500 30, 600 16 S 800 2, 900 16 S 1100 30, 1200 16 V 40 H 0 Z"/><path class="front" d="M0 24 C 100 10, 200 10, 300 24 S 500 38, 600 24 S 800 10, 900 24 S 1100 38, 1200 24 V 40 H 0 Z"/></svg></div></div>
 <div class="wrap read">
 <section class="section" aria-labelledby="b1"><h2 id="b1">The steps</h2>
 <ol class="steps">
-<li>Count the atoms of each element on both sides, with every coefficient set to 1.</li>
-<li>Start with one substance and give it a coefficient of 1 for now.</li>
-<li>Work through the elements one at a time. Divide the atoms a substance must supply by the atoms in one of its formulas, and that is its coefficient. A group that stays whole on both sides can be counted as one block.</li>
-<li>If a coefficient comes out as a fraction, keep it for now and multiply every coefficient at the end to clear it.</li>
-<li>Check that both sides have the same number of atoms of each element.</li>
-<li class="redox">In a redox reaction, find the oxidation numbers first. Electrons lost must equal electrons gained, so scale both to their lowest common multiple before you count the rest.</li>
+<li>Count the atoms of each element on both sides with every coefficient set to 1.</li>
+<li>Pick one substance to start with and set its coefficient to 1 for now.</li>
+<li>Work through the elements one at a time. Divide the atoms a substance needs to supply by the atoms in one of its formulas to get its coefficient. Any group that stays whole on both sides can be counted as one unit.</li>
+<li>If a coefficient comes out as a fraction, keep it for now and multiply every coefficient at the end to clear the denominator.</li>
+<li>Check that both sides have the same number of atoms of every element.</li>
+<li class="redox">In a redox reaction, find the oxidation numbers first. Electrons lost must equal electrons gained, so scale both to their lowest common multiple before counting the rest.</li>
 </ol></section>
 <section class="section" aria-labelledby="b2"><h2 id="b2">Worked examples</h2>
-<p class="note">An empty slot counts as 1.</p>
+<p class="note">An empty box counts as coefficient 1.</p>
 <article class="card ex" aria-labelledby="ex1">
 <h3 id="ex1"><span class="n">1</span>Simple</h3>
 <div class="stage-row"><span class="lab">Before</span><div><p class="eq" role="img" aria-label="H2 + O2 yields H2O, conditions heat"><span class="side"><span class="term"><span class="slot"></span><span class="f">H<sub>2</sub></span></span><span class="term"><span class="op">+</span><span class="slot"></span><span class="f">O<sub>2</sub></span></span></span><span class="rhs"><span class="arr"><span class="cond">heat</span><svg class="arr-line" viewBox="0 0 48 14" aria-hidden="true" focusable="false"><path d="M2 7h40" /><path d="M36 2l8 5-8 5" /></svg></span><span class="side"><span class="term"><span class="slot"></span><span class="f">H<sub>2</sub>O</span></span></span></span></p><div class="tally"><span class="pill ok">H 2 = 2</span><span class="pill">O 2 ≠ 1</span></div></div></div>
@@ -385,7 +385,7 @@ body.share { min-height: 100vh; min-height: 100dvh; display: flex; flex-directio
 <details class="worked"><summary><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"/></svg>Step-by-step solution</summary>
 <ol>
 <li>Count the atoms with every coefficient set to 1. Left side: Al 1, H 2, S 1, O 4. Right side: Al 2, H 2, S 3, O 12.</li>
-<li>The <span class="f">SO<sub>4</sub></span> group stays whole on both sides, so you can count it as one block.</li>
+<li>The <span class="f">SO<sub>4</sub></span> group stays intact on both sides, so count it as one unit.</li>
 <li>Start with <span class="f">Al<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub></span> and give it a coefficient of 1 for now.</li>
 <li>For Al, <span class="f">Al</span> must supply 2 and each <span class="f">Al</span> has 1, so its coefficient is 2.</li>
 <li>For S, <span class="f">H<sub>2</sub>SO<sub>4</sub></span> must supply 3 and each <span class="f">H<sub>2</sub>SO<sub>4</sub></span> has 1, so its coefficient is 3.</li>
@@ -414,9 +414,9 @@ body.share { min-height: 100vh; min-height: 100dvh; display: flex; flex-directio
 <div class="stage-row"><span class="lab">After</span><div><p class="eq" role="img" aria-label="3 Cu + 8 HNO3 yields 3 Cu(NO3)2 + 2 NO + 4 H2O, conditions dilute"><span class="side"><span class="term"><span class="slot on">3</span><span class="f">Cu</span></span><span class="term"><span class="op">+</span><span class="slot on">8</span><span class="f">HNO<sub>3</sub></span></span></span><span class="rhs"><span class="arr"><span class="cond">dilute</span><svg class="arr-line" viewBox="0 0 48 14" aria-hidden="true" focusable="false"><path d="M2 7h40" /><path d="M36 2l8 5-8 5" /></svg></span><span class="side"><span class="term"><span class="slot on">3</span><span class="f">Cu(NO<sub>3</sub>)<sub>2</sub></span></span><span class="term"><span class="op">+</span><span class="slot on">2</span><span class="f">NO</span></span><span class="term"><span class="op">+</span><span class="slot on">4</span><span class="f">H<sub>2</sub>O</span></span></span></span></p><div class="tally"><span class="pill ok">Cu 3 = 3</span><span class="pill ok">H 8 = 8</span><span class="pill ok">N 8 = 8</span><span class="pill ok">O 24 = 24</span></div></div></div>
 <details class="worked"><summary><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"/></svg>Step-by-step solution</summary>
 <ol>
-<li>Cu changes oxidation number: 0 in <span class="f">Cu</span>, +2 in <span class="f">Cu(NO<sub>3</sub>)<sub>2</sub></span>.</li>
-<li>N changes oxidation number: +5 in <span class="f">HNO<sub>3</sub></span>, +2 in <span class="f">NO</span>.</li>
-<li>Only part of the N in <span class="f">HNO<sub>3</sub></span> changes. The rest stays at +5 and only goes into making <span class="f">Cu(NO<sub>3</sub>)<sub>2</sub></span>.</li>
+<li>Cu changes oxidation number from 0 in <span class="f">Cu</span> to +2 in <span class="f">Cu(NO<sub>3</sub>)<sub>2</sub></span>.</li>
+<li>N changes oxidation number from +5 in <span class="f">HNO<sub>3</sub></span> to +2 in <span class="f">NO</span>.</li>
+<li>Only part of N in <span class="f">HNO<sub>3</sub></span> changes oxidation state. The rest stays at +5 in <span class="f">Cu(NO<sub>3</sub>)<sub>2</sub></span>.</li>
 <li>Cu loses 2e⁻, going up from 0 to +2.</li>
 <li>N gains 3e⁻, going down from +5 to +2.</li>
 <li>Electrons lost must equal electrons gained. The LCM of 2 and 3 is 6, so multiply the loss by 3 and the gain by 2.</li>
@@ -430,10 +430,10 @@ body.share { min-height: 100vh; min-height: 100dvh; display: flex; flex-directio
 </article>
 </section>
 <aside class="play stage th-ocean" aria-labelledby="play-title">
-<h2 id="play-title">Practise it in a 2-minute game</h2>
+<h2 id="play-title">Practice it in a 2-minute game</h2>
 <img src="../../static/img/bebinh-cheer.webp" width="104" height="104" alt="" loading="lazy">
-<p>Drag a coefficient in front of each substance and tap Check. Get it wrong and Bé Bình gives you a one-line hint.</p>
-<div class="go"><a class="btn btn-accent" href="https://play.google.com/store/apps/details?id=com.boped.chemabc&amp;referrer=utm_source%3Dsite%26utm_campaign%3Dcan-bang-phuong-trinh-en"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5v11"/><path d="M7.5 10.5 12 15l4.5-4.5"/><path d="M4.5 15.5v2.5a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2v-2.5"/></svg>Get it on Google Play</a><small>Android · free</small></div>
+<p>Drag coefficients in front of each formula and tap Check. A first miss gives a one-line hint and atom count; a second miss opens worked steps.</p>
+<div class="go"><a class="btn btn-accent" href="https://play.google.com/store/apps/details?id=com.boped.chemabc&amp;referrer=utm_source%3Dsite%26utm_campaign%3Dcan-bang-phuong-trinh-en"><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke="currentColor" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="M12 3.5v11"/><path d="M7.5 10.5 12 15l4.5-4.5"/><path d="M4.5 15.5v2.5a2 2 0 0 0 2 2h11a2 2 0 0 0 2-2v-2.5"/></svg>Get it on Google Play</a><small>Android · offline · no account</small></div>
 </aside>
 </div></main>
 <footer class="foot"><div class="wrap">
