@@ -155,6 +155,7 @@ main { display: block; }
 .section > h2, .h2 { font: 700 23px/1.45 var(--font-head); margin-bottom: 12px; }
 .note { color: var(--ink-muted); font-size: 14px; line-height: 1.6; }
 .section > .note { margin: -6px 0 12px; }
+.others { margin: 0 0 18px; padding-left: 20px; line-height: 1.9; }
 .card { background: var(--surface); border: 2px solid var(--line); border-radius: 20px; overflow: hidden; }
 .tscroll { overflow-x: auto; overscroll-behavior-x: contain; }
 table { width: 100%; border-collapse: collapse; }
@@ -358,7 +359,7 @@ body.share { min-height: 100vh; min-height: 100dvh; display: flex; flex-directio
 <li>Count the atoms of each element on both sides with every coefficient set to 1.</li>
 <li>Pick one substance to start with and set its coefficient to 1 for now.</li>
 <li>Work through the elements one at a time. Divide the atoms a substance needs to supply by the atoms in one of its formulas to get its coefficient. Any group that stays whole on both sides can be counted as one unit.</li>
-<li>If a coefficient comes out as a fraction, keep it for now and multiply every coefficient at the end to clear the denominator.</li>
+<li>If a division does not come out whole, go back, give the first substance 2 instead of 1 (or a larger number if 2 is not enough) and count again.</li>
 <li>Check that both sides have the same number of atoms of every element.</li>
 <li class="redox">In a redox reaction, find the oxidation numbers first. Electrons lost must equal electrons gained, so scale both to their lowest common multiple before counting the rest.</li>
 </ol></section>
@@ -372,8 +373,8 @@ body.share { min-height: 100vh; min-height: 100dvh; display: flex; flex-directio
 <ol>
 <li>Count the atoms with every coefficient set to 1. Left side: H 2, O 2. Right side: H 2, O 1.</li>
 <li>Start with <span class="f">O<sub>2</sub></span> and give it a coefficient of 1 for now.</li>
-<li>For O, <span class="f">H<sub>2</sub>O</span> must supply 2 and each <span class="f">H<sub>2</sub>O</span> has 1, so its coefficient is 2.</li>
-<li>For H, <span class="f">H<sub>2</sub></span> must supply 4 and each <span class="f">H<sub>2</sub></span> has 2, so its coefficient is 2.</li>
+<li>Count O: the other side has 2, so the side with <span class="f">H<sub>2</sub>O</span> needs 2 too. Each <span class="f">H<sub>2</sub>O</span> has 1, so its coefficient is 2 ÷ 1 = 2.</li>
+<li>Count H: the other side has 2 × 2 = 4, so the side with <span class="f">H<sub>2</sub></span> needs 4 too. Each <span class="f">H<sub>2</sub></span> has 2, so its coefficient is 4 ÷ 2 = 2.</li>
 <li>Check: each side has H 4, O 2, so the equation is balanced.</li>
 </ol></details>
 </article>
@@ -384,26 +385,25 @@ body.share { min-height: 100vh; min-height: 100dvh; display: flex; flex-directio
 <details class="worked"><summary><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"/></svg>Step-by-step solution</summary>
 <ol>
 <li>Count the atoms with every coefficient set to 1. Left side: Al 1, H 2, S 1, O 4. Right side: Al 2, H 2, S 3, O 12.</li>
-<li>The <span class="f">SO<sub>4</sub></span> group stays intact on both sides, so count it as one unit.</li>
+<li>The <span class="f">SO<sub>4</sub></span> group stays whole. Each one has 1 S, so counting S tells you how many groups there are.</li>
 <li>Start with <span class="f">Al<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub></span> and give it a coefficient of 1 for now.</li>
-<li>For Al, <span class="f">Al</span> must supply 2 and each <span class="f">Al</span> has 1, so its coefficient is 2.</li>
-<li>For S, <span class="f">H<sub>2</sub>SO<sub>4</sub></span> must supply 3 and each <span class="f">H<sub>2</sub>SO<sub>4</sub></span> has 1, so its coefficient is 3.</li>
-<li>For H, <span class="f">H<sub>2</sub></span> must supply 6 and each <span class="f">H<sub>2</sub></span> has 2, so its coefficient is 3.</li>
+<li>Count Al: the other side has 2 and this side has none yet. So the coefficient of Al is 2.</li>
+<li>Count S: the other side has 3, so the side with <span class="f">H<sub>2</sub>SO<sub>4</sub></span> needs 3 too. Each <span class="f">H<sub>2</sub>SO<sub>4</sub></span> has 1, so its coefficient is 3 ÷ 1 = 3.</li>
+<li>Count H: the other side has 3 × 2 = 6, so the side with <span class="f">H<sub>2</sub></span> needs 6 too. Each <span class="f">H<sub>2</sub></span> has 2, so its coefficient is 6 ÷ 2 = 3.</li>
 <li>Check: each side has Al 2, H 6, S 3, O 12, so the equation is balanced.</li>
 </ol></details>
 </article>
 <article class="card ex" aria-labelledby="ex3">
-<h3 id="ex3"><span class="n">3</span>Fraction coefficient</h3>
+<h3 id="ex3"><span class="n">3</span>Starting from 2</h3>
 <div class="stage-row"><span class="lab">Before</span><div><p class="eq" role="img" aria-label="C2H6 + O2 yields CO2 + H2O, conditions heat"><span class="side"><span class="term"><span class="slot"></span><span class="f">C<sub>2</sub>H<sub>6</sub></span></span><span class="term"><span class="op">+</span><span class="slot"></span><span class="f">O<sub>2</sub></span></span></span><span class="rhs"><span class="arr"><span class="cond">heat</span><svg class="arr-line" viewBox="0 0 48 14" aria-hidden="true" focusable="false"><path d="M2 7h40" /><path d="M36 2l8 5-8 5" /></svg></span><span class="side"><span class="term"><span class="slot"></span><span class="f">CO<sub>2</sub></span></span><span class="term"><span class="op">+</span><span class="slot"></span><span class="f">H<sub>2</sub>O</span></span></span></span></p><div class="tally"><span class="pill">C 2 ≠ 1</span><span class="pill">H 6 ≠ 2</span><span class="pill">O 2 ≠ 3</span></div></div></div>
 <div class="stage-row"><span class="lab">After</span><div><p class="eq" role="img" aria-label="2 C2H6 + 7 O2 yields 4 CO2 + 6 H2O, conditions heat"><span class="side"><span class="term"><span class="slot on">2</span><span class="f">C<sub>2</sub>H<sub>6</sub></span></span><span class="term"><span class="op">+</span><span class="slot on">7</span><span class="f">O<sub>2</sub></span></span></span><span class="rhs"><span class="arr"><span class="cond">heat</span><svg class="arr-line" viewBox="0 0 48 14" aria-hidden="true" focusable="false"><path d="M2 7h40" /><path d="M36 2l8 5-8 5" /></svg></span><span class="side"><span class="term"><span class="slot on">4</span><span class="f">CO<sub>2</sub></span></span><span class="term"><span class="op">+</span><span class="slot on">6</span><span class="f">H<sub>2</sub>O</span></span></span></span></p><div class="tally"><span class="pill ok">C 4 = 4</span><span class="pill ok">H 12 = 12</span><span class="pill ok">O 14 = 14</span></div></div></div>
 <details class="worked"><summary><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"/></svg>Step-by-step solution</summary>
 <ol>
 <li>Count the atoms with every coefficient set to 1. Left side: C 2, H 6, O 2. Right side: C 1, H 2, O 3.</li>
-<li>Start with <span class="f">C<sub>2</sub>H<sub>6</sub></span> and give it a coefficient of 1 for now.</li>
-<li>For C, <span class="f">CO<sub>2</sub></span> must supply 2 and each <span class="f">CO<sub>2</sub></span> has 1, so its coefficient is 2.</li>
-<li>For H, <span class="f">H<sub>2</sub>O</span> must supply 6 and each <span class="f">H<sub>2</sub>O</span> has 2, so its coefficient is 3.</li>
-<li>For O, <span class="f">O<sub>2</sub></span> must supply 7 and each <span class="f">O<sub>2</sub></span> has 2, so its coefficient is 7/2. Keep the fraction for now; a later step clears it.</li>
-<li>Multiply every coefficient by 2 to clear the fraction: 2, 7, 4, 6.</li>
+<li>Start with <span class="f">C<sub>2</sub>H<sub>6</sub></span> and put 2 in front. With 1, a later division would not come out whole.</li>
+<li>Count C: the other side has 2 × 2 = 4, so the side with <span class="f">CO<sub>2</sub></span> needs 4 too. Each <span class="f">CO<sub>2</sub></span> has 1, so its coefficient is 4 ÷ 1 = 4.</li>
+<li>Count H: the other side has 2 × 6 = 12, so the side with <span class="f">H<sub>2</sub>O</span> needs 12 too. Each <span class="f">H<sub>2</sub>O</span> has 2, so its coefficient is 12 ÷ 2 = 6.</li>
+<li>Count O: the other side has 4 × 2 + 6 = 14, so the side with <span class="f">O<sub>2</sub></span> needs 14 too. Each <span class="f">O<sub>2</sub></span> has 2, so its coefficient is 14 ÷ 2 = 7.</li>
 <li>Check: each side has C 4, H 12, O 14, so the equation is balanced.</li>
 </ol></details>
 </article>
@@ -413,17 +413,21 @@ body.share { min-height: 100vh; min-height: 100dvh; display: flex; flex-directio
 <div class="stage-row"><span class="lab">After</span><div><p class="eq" role="img" aria-label="3 Cu + 8 HNO3 yields 3 Cu(NO3)2 + 2 NO + 4 H2O, conditions dilute"><span class="side"><span class="term"><span class="slot on">3</span><span class="f">Cu</span></span><span class="term"><span class="op">+</span><span class="slot on">8</span><span class="f">HNO<sub>3</sub></span></span></span><span class="rhs"><span class="arr"><span class="cond">dilute</span><svg class="arr-line" viewBox="0 0 48 14" aria-hidden="true" focusable="false"><path d="M2 7h40" /><path d="M36 2l8 5-8 5" /></svg></span><span class="side"><span class="term"><span class="slot on">3</span><span class="f">Cu(NO<sub>3</sub>)<sub>2</sub></span></span><span class="term"><span class="op">+</span><span class="slot on">2</span><span class="f">NO</span></span><span class="term"><span class="op">+</span><span class="slot on">4</span><span class="f">H<sub>2</sub>O</span></span></span></span></p><div class="tally"><span class="pill ok">Cu 3 = 3</span><span class="pill ok">H 8 = 8</span><span class="pill ok">N 8 = 8</span><span class="pill ok">O 24 = 24</span></div></div></div>
 <details class="worked"><summary><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"/></svg>Step-by-step solution</summary>
 <ol>
+<li>The <span class="f">NO<sub>3</sub></span> group has valence 1 and counts as −1 as a whole.</li>
+<li>Find Cu in <span class="f">Cu(NO<sub>3</sub>)<sub>2</sub></span>. <span class="f">NO<sub>3</sub></span>: 2 × (−1) = −2. The whole formula adds up to 0, so Cu is +2.</li>
 <li>Cu changes oxidation number from 0 in <span class="f">Cu</span> to +2 in <span class="f">Cu(NO<sub>3</sub>)<sub>2</sub></span>.</li>
+<li>Find N in <span class="f">HNO<sub>3</sub></span>. H: +1; O: 3 × (−2) = −6. The whole formula adds up to 0, so N is +5.</li>
+<li>Find N in <span class="f">NO</span>. O: −2. The whole formula adds up to 0, so N is +2.</li>
 <li>N changes oxidation number from +5 in <span class="f">HNO<sub>3</sub></span> to +2 in <span class="f">NO</span>.</li>
-<li>Only part of N in <span class="f">HNO<sub>3</sub></span> changes oxidation state. The rest stays at +5 in <span class="f">Cu(NO<sub>3</sub>)<sub>2</sub></span>.</li>
+<li>Only some of the N in <span class="f">HNO<sub>3</sub></span> changes oxidation number. The rest stays at +5 in <span class="f">Cu(NO<sub>3</sub>)<sub>2</sub></span> and is called the medium. So leave <span class="f">HNO<sub>3</sub></span> until later.</li>
 <li>Cu loses 2e⁻, going up from 0 to +2.</li>
 <li>N gains 3e⁻, going down from +5 to +2.</li>
-<li>Electrons lost must equal electrons gained. The LCM of 2 and 3 is 6, so multiply the loss by 3 and the gain by 2.</li>
-<li>Put 3 in front of <span class="f">Cu</span> (from the Cu count).</li>
-<li>Put 3 in front of <span class="f">Cu(NO<sub>3</sub>)<sub>2</sub></span> (from the Cu count).</li>
-<li>Put 2 in front of <span class="f">NO</span> (from the N count).</li>
-<li><span class="f">HNO<sub>3</sub></span> is left. For N, it must supply 8 and each <span class="f">HNO<sub>3</sub></span> has 1, so its coefficient is 8.</li>
-<li><span class="f">H<sub>2</sub>O</span> is left. For H, it must supply 8 and each <span class="f">H<sub>2</sub>O</span> has 2, so its coefficient is 4.</li>
+<li>Electrons lost must equal electrons gained. The smallest number that 2 and 3 both go into is 6, so multiply the losing line by 3 and the gaining line by 2.</li>
+<li>After multiplying there are 3 Cu, so put 3 in front of Cu.</li>
+<li>After multiplying there are 3 Cu. Each <span class="f">Cu(NO<sub>3</sub>)<sub>2</sub></span> has 1, so put 3 in front of <span class="f">Cu(NO<sub>3</sub>)<sub>2</sub></span>.</li>
+<li>After multiplying there are 2 N. Each <span class="f">NO</span> has 1, so put 2 in front of <span class="f">NO</span>.</li>
+<li><span class="f">HNO<sub>3</sub></span> is left. Count N: the other side has 3 × 2 + 2 = 8, so the side with <span class="f">HNO<sub>3</sub></span> needs 8 too. Each <span class="f">HNO<sub>3</sub></span> has 1, so its coefficient is 8.</li>
+<li><span class="f">H<sub>2</sub>O</span> is left. Count H: the other side has 8, so the side with <span class="f">H<sub>2</sub>O</span> needs 8 too. Each <span class="f">H<sub>2</sub>O</span> has 2, so its coefficient is 4.</li>
 <li>Check: each side has Cu 3, H 8, N 8, O 24, so the equation is balanced.</li>
 </ol></details>
 </article>

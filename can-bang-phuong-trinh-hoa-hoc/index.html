@@ -155,6 +155,7 @@ main { display: block; }
 .section > h2, .h2 { font: 700 23px/1.45 var(--font-head); margin-bottom: 12px; }
 .note { color: var(--ink-muted); font-size: 14px; line-height: 1.6; }
 .section > .note { margin: -6px 0 12px; }
+.others { margin: 0 0 18px; padding-left: 20px; line-height: 1.9; }
 .card { background: var(--surface); border: 2px solid var(--line); border-radius: 20px; overflow: hidden; }
 .tscroll { overflow-x: auto; overscroll-behavior-x: contain; }
 table { width: 100%; border-collapse: collapse; }
@@ -357,8 +358,8 @@ body.share { min-height: 100vh; min-height: 100dvh; display: flex; flex-directio
 <ol class="steps">
 <li>Đếm số nguyên tử của từng nguyên tố ở hai vế khi mọi hệ số đều là 1.</li>
 <li>Chọn một chất để bắt đầu, tạm cho hệ số 1.</li>
-<li>Xét lần lượt từng nguyên tố: chất nào cần góp bao nhiêu nguyên tử thì chia cho số nguyên tử trong một phân tử của nó để ra hệ số. Nhóm nguyên tử giữ nguyên ở hai vế thì đếm cả nhóm như một khối cũng được.</li>
-<li>Hệ số ra phân số thì cứ tạm giữ, đến bước cuối nhân toàn bộ hệ số lên để bỏ mẫu.</li>
+<li>Xét lần lượt từng nguyên tố: chất nào cần góp bao nhiêu nguyên tử thì chia cho số nguyên tử trong công thức của nó để ra hệ số. Nhóm nguyên tử giữ nguyên ở hai vế thì đếm cả nhóm như một khối cũng được.</li>
+<li>Nếu có bước chia bị lẻ thì quay lại, cho chất đầu tiên hệ số 2 thay vì 1 (vẫn lẻ thì thử số lớn hơn) rồi đếm lại.</li>
 <li>Kiểm tra lại sao cho hai vế có cùng số nguyên tử ở mọi nguyên tố.</li>
 <li class="redox">Với phản ứng oxi hóa khử, tìm số oxi hóa trước. Số electron nhường phải bằng số electron nhận, nên nhân hai bên theo bội chung nhỏ nhất rồi mới đếm phần còn lại.</li>
 </ol></section>
@@ -372,8 +373,8 @@ body.share { min-height: 100vh; min-height: 100dvh; display: flex; flex-directio
 <ol>
 <li>Đếm số nguyên tử khi mọi hệ số đều là 1. Vế trái: H 2, O 2. Vế phải: H 2, O 1.</li>
 <li>Bắt đầu từ <span class="f">O<sub>2</sub></span>, tạm cho hệ số 1.</li>
-<li>Xét O: <span class="f">H<sub>2</sub>O</span> cần góp 2 nguyên tử O, mỗi <span class="f">H<sub>2</sub>O</span> có 1. Vậy hệ số của <span class="f">H<sub>2</sub>O</span> là 2.</li>
-<li>Xét H: <span class="f">H<sub>2</sub></span> cần góp 4 nguyên tử H, mỗi <span class="f">H<sub>2</sub></span> có 2. Vậy hệ số của <span class="f">H<sub>2</sub></span> là 2.</li>
+<li>Đếm O: vế kia có 2, nên vế có <span class="f">H<sub>2</sub>O</span> cũng cần 2. Mỗi <span class="f">H<sub>2</sub>O</span> có 1 O, nên hệ số của <span class="f">H<sub>2</sub>O</span> là 2 : 1 = 2.</li>
+<li>Đếm H: vế kia có 2 × 2 = 4, nên vế có <span class="f">H<sub>2</sub></span> cũng cần 4. Mỗi <span class="f">H<sub>2</sub></span> có 2 H, nên hệ số của <span class="f">H<sub>2</sub></span> là 4 : 2 = 2.</li>
 <li>Kiểm tra lại: mỗi vế đều có H 4, O 2. Phương trình đã cân bằng.</li>
 </ol></details>
 </article>
@@ -384,26 +385,25 @@ body.share { min-height: 100vh; min-height: 100dvh; display: flex; flex-directio
 <details class="worked"><summary><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"/></svg>Lời giải từng bước</summary>
 <ol>
 <li>Đếm số nguyên tử khi mọi hệ số đều là 1. Vế trái: Al 1, H 2, S 1, O 4. Vế phải: Al 2, H 2, S 3, O 12.</li>
-<li>Nhóm <span class="f">SO<sub>4</sub></span> giữ nguyên ở hai vế, nên đếm cả nhóm như một khối.</li>
+<li>Nhóm <span class="f">SO<sub>4</sub></span> không bị tách ra. Mỗi nhóm có 1 S, nên đếm S là biết có mấy nhóm.</li>
 <li>Bắt đầu từ <span class="f">Al<sub>2</sub>(SO<sub>4</sub>)<sub>3</sub></span>, tạm cho hệ số 1.</li>
-<li>Xét Al: <span class="f">Al</span> cần góp 2 nguyên tử Al, mỗi <span class="f">Al</span> có 1. Vậy hệ số của <span class="f">Al</span> là 2.</li>
-<li>Xét S: <span class="f">H<sub>2</sub>SO<sub>4</sub></span> cần góp 3 nguyên tử S, mỗi <span class="f">H<sub>2</sub>SO<sub>4</sub></span> có 1. Vậy hệ số của <span class="f">H<sub>2</sub>SO<sub>4</sub></span> là 3.</li>
-<li>Xét H: <span class="f">H<sub>2</sub></span> cần góp 6 nguyên tử H, mỗi <span class="f">H<sub>2</sub></span> có 2. Vậy hệ số của <span class="f">H<sub>2</sub></span> là 3.</li>
+<li>Đếm Al: vế kia có 2, vế này chưa có. Vậy hệ số của Al là 2.</li>
+<li>Đếm S: vế kia có 3, nên vế có <span class="f">H<sub>2</sub>SO<sub>4</sub></span> cũng cần 3. Mỗi <span class="f">H<sub>2</sub>SO<sub>4</sub></span> có 1 S, nên hệ số của <span class="f">H<sub>2</sub>SO<sub>4</sub></span> là 3 : 1 = 3.</li>
+<li>Đếm H: vế kia có 3 × 2 = 6, nên vế có <span class="f">H<sub>2</sub></span> cũng cần 6. Mỗi <span class="f">H<sub>2</sub></span> có 2 H, nên hệ số của <span class="f">H<sub>2</sub></span> là 6 : 2 = 3.</li>
 <li>Kiểm tra lại: mỗi vế đều có Al 2, H 6, S 3, O 12. Phương trình đã cân bằng.</li>
 </ol></details>
 </article>
 <article class="card ex" aria-labelledby="ex3">
-<h3 id="ex3"><span class="n">3</span>Hệ số ra phân số</h3>
+<h3 id="ex3"><span class="n">3</span>Bắt đầu bằng hệ số 2</h3>
 <div class="stage-row"><span class="lab">Trước</span><div><p class="eq" role="img" aria-label="C2H6 + O2 tạo thành CO2 + H2O, điều kiện t°"><span class="side"><span class="term"><span class="slot"></span><span class="f">C<sub>2</sub>H<sub>6</sub></span></span><span class="term"><span class="op">+</span><span class="slot"></span><span class="f">O<sub>2</sub></span></span></span><span class="rhs"><span class="arr"><span class="cond">t°</span><svg class="arr-line" viewBox="0 0 48 14" aria-hidden="true" focusable="false"><path d="M2 7h40" /><path d="M36 2l8 5-8 5" /></svg></span><span class="side"><span class="term"><span class="slot"></span><span class="f">CO<sub>2</sub></span></span><span class="term"><span class="op">+</span><span class="slot"></span><span class="f">H<sub>2</sub>O</span></span></span></span></p><div class="tally"><span class="pill">C 2 ≠ 1</span><span class="pill">H 6 ≠ 2</span><span class="pill">O 2 ≠ 3</span></div></div></div>
 <div class="stage-row"><span class="lab">Sau</span><div><p class="eq" role="img" aria-label="2 C2H6 + 7 O2 tạo thành 4 CO2 + 6 H2O, điều kiện t°"><span class="side"><span class="term"><span class="slot on">2</span><span class="f">C<sub>2</sub>H<sub>6</sub></span></span><span class="term"><span class="op">+</span><span class="slot on">7</span><span class="f">O<sub>2</sub></span></span></span><span class="rhs"><span class="arr"><span class="cond">t°</span><svg class="arr-line" viewBox="0 0 48 14" aria-hidden="true" focusable="false"><path d="M2 7h40" /><path d="M36 2l8 5-8 5" /></svg></span><span class="side"><span class="term"><span class="slot on">4</span><span class="f">CO<sub>2</sub></span></span><span class="term"><span class="op">+</span><span class="slot on">6</span><span class="f">H<sub>2</sub>O</span></span></span></span></p><div class="tally"><span class="pill ok">C 4 = 4</span><span class="pill ok">H 12 = 12</span><span class="pill ok">O 14 = 14</span></div></div></div>
 <details class="worked"><summary><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"/></svg>Lời giải từng bước</summary>
 <ol>
 <li>Đếm số nguyên tử khi mọi hệ số đều là 1. Vế trái: C 2, H 6, O 2. Vế phải: C 1, H 2, O 3.</li>
-<li>Bắt đầu từ <span class="f">C<sub>2</sub>H<sub>6</sub></span>, tạm cho hệ số 1.</li>
-<li>Xét C: <span class="f">CO<sub>2</sub></span> cần góp 2 nguyên tử C, mỗi <span class="f">CO<sub>2</sub></span> có 1. Vậy hệ số của <span class="f">CO<sub>2</sub></span> là 2.</li>
-<li>Xét H: <span class="f">H<sub>2</sub>O</span> cần góp 6 nguyên tử H, mỗi <span class="f">H<sub>2</sub>O</span> có 2. Vậy hệ số của <span class="f">H<sub>2</sub>O</span> là 3.</li>
-<li>Xét O: <span class="f">O<sub>2</sub></span> cần góp 7 nguyên tử O, mỗi <span class="f">O<sub>2</sub></span> có 2. Hệ số là 7/2, chưa phải số nguyên. Tạm giữ phân số này, bước sau nhân lên để khử mẫu.</li>
-<li>Nhân mọi hệ số với 2 để khử phân số, được 2, 7, 4, 6.</li>
+<li>Bắt đầu từ <span class="f">C<sub>2</sub>H<sub>6</sub></span>, đặt 2 ở trước. Nếu để 1 thì bước sau chia bị lẻ.</li>
+<li>Đếm C: vế kia có 2 × 2 = 4, nên vế có <span class="f">CO<sub>2</sub></span> cũng cần 4. Mỗi <span class="f">CO<sub>2</sub></span> có 1 C, nên hệ số của <span class="f">CO<sub>2</sub></span> là 4 : 1 = 4.</li>
+<li>Đếm H: vế kia có 2 × 6 = 12, nên vế có <span class="f">H<sub>2</sub>O</span> cũng cần 12. Mỗi <span class="f">H<sub>2</sub>O</span> có 2 H, nên hệ số của <span class="f">H<sub>2</sub>O</span> là 12 : 2 = 6.</li>
+<li>Đếm O: vế kia có 4 × 2 + 6 = 14, nên vế có <span class="f">O<sub>2</sub></span> cũng cần 14. Mỗi <span class="f">O<sub>2</sub></span> có 2 O, nên hệ số của <span class="f">O<sub>2</sub></span> là 14 : 2 = 7.</li>
 <li>Kiểm tra lại: mỗi vế đều có C 4, H 12, O 14. Phương trình đã cân bằng.</li>
 </ol></details>
 </article>
@@ -413,17 +413,21 @@ body.share { min-height: 100vh; min-height: 100dvh; display: flex; flex-directio
 <div class="stage-row"><span class="lab">Sau</span><div><p class="eq" role="img" aria-label="3 Cu + 8 HNO3 tạo thành 3 Cu(NO3)2 + 2 NO + 4 H2O, điều kiện loãng"><span class="side"><span class="term"><span class="slot on">3</span><span class="f">Cu</span></span><span class="term"><span class="op">+</span><span class="slot on">8</span><span class="f">HNO<sub>3</sub></span></span></span><span class="rhs"><span class="arr"><span class="cond">loãng</span><svg class="arr-line" viewBox="0 0 48 14" aria-hidden="true" focusable="false"><path d="M2 7h40" /><path d="M36 2l8 5-8 5" /></svg></span><span class="side"><span class="term"><span class="slot on">3</span><span class="f">Cu(NO<sub>3</sub>)<sub>2</sub></span></span><span class="term"><span class="op">+</span><span class="slot on">2</span><span class="f">NO</span></span><span class="term"><span class="op">+</span><span class="slot on">4</span><span class="f">H<sub>2</sub>O</span></span></span></span></p><div class="tally"><span class="pill ok">Cu 3 = 3</span><span class="pill ok">H 8 = 8</span><span class="pill ok">N 8 = 8</span><span class="pill ok">O 24 = 24</span></div></div></div>
 <details class="worked"><summary><svg viewBox="0 0 24 24" aria-hidden="true" focusable="false" fill="none" stroke-width="2.4" stroke-linecap="round" stroke-linejoin="round"><path d="m9 5 7 7-7 7"/></svg>Lời giải từng bước</summary>
 <ol>
+<li>Nhóm <span class="f">NO<sub>3</sub></span> có hóa trị I, tính cả nhóm là −1.</li>
+<li>Tính Cu trong <span class="f">Cu(NO<sub>3</sub>)<sub>2</sub></span>. <span class="f">NO<sub>3</sub></span>: 2 × (−1) = −2. Cả công thức cộng lại bằng 0, nên Cu là +2.</li>
 <li>Cu đổi số oxi hóa từ 0 trong <span class="f">Cu</span> sang +2 trong <span class="f">Cu(NO<sub>3</sub>)<sub>2</sub></span>.</li>
+<li>Tính N trong <span class="f">HNO<sub>3</sub></span>. H: +1; O: 3 × (−2) = −6. Cả công thức cộng lại bằng 0, nên N là +5.</li>
+<li>Tính N trong <span class="f">NO</span>. O: −2. Cả công thức cộng lại bằng 0, nên N là +2.</li>
 <li>N đổi số oxi hóa từ +5 trong <span class="f">HNO<sub>3</sub></span> sang +2 trong <span class="f">NO</span>.</li>
-<li>Chỉ một phần N trong <span class="f">HNO<sub>3</sub></span> đổi số oxi hóa. Phần còn lại giữ +5 trong <span class="f">Cu(NO<sub>3</sub>)<sub>2</sub></span> (phần môi trường).</li>
+<li>Chỉ một phần N trong <span class="f">HNO<sub>3</sub></span> đổi số oxi hóa. Phần còn lại vẫn là +5, nằm trong <span class="f">Cu(NO<sub>3</sub>)<sub>2</sub></span>, gọi là môi trường. Vì vậy khoan đặt số trước <span class="f">HNO<sub>3</sub></span>.</li>
 <li>Cu nhường 2e, số oxi hóa tăng từ 0 lên +2.</li>
 <li>N nhận 3e, số oxi hóa giảm từ +5 xuống +2.</li>
-<li>Số electron nhường phải bằng số electron nhận. BCNN của 2 và 3 là 6, nên nhân bên nhường với 3, bên nhận với 2.</li>
-<li>Đặt 3 trước <span class="f">Cu</span> (theo số nguyên tử Cu).</li>
-<li>Đặt 3 trước <span class="f">Cu(NO<sub>3</sub>)<sub>2</sub></span> (theo số nguyên tử Cu).</li>
-<li>Đặt 2 trước <span class="f">NO</span> (theo số nguyên tử N).</li>
-<li>Còn <span class="f">HNO<sub>3</sub></span>. Xét N: <span class="f">HNO<sub>3</sub></span> cần góp 8 nguyên tử N, mỗi <span class="f">HNO<sub>3</sub></span> có 1, nên đặt 8.</li>
-<li>Còn <span class="f">H<sub>2</sub>O</span>. Xét H: <span class="f">H<sub>2</sub>O</span> cần góp 8 nguyên tử H, mỗi <span class="f">H<sub>2</sub>O</span> có 2, nên đặt 4.</li>
+<li>Số e nhường phải bằng số e nhận. Số nhỏ nhất chia hết cho cả 2 và 3 là 6, nên dòng nhường nhân 3, dòng nhận nhân 2.</li>
+<li>Nhân xong có 3 Cu, nên đặt 3 trước Cu.</li>
+<li>Nhân xong có 3 Cu. Mỗi <span class="f">Cu(NO<sub>3</sub>)<sub>2</sub></span> có 1 Cu, nên đặt 3 trước <span class="f">Cu(NO<sub>3</sub>)<sub>2</sub></span>.</li>
+<li>Nhân xong có 2 N. Mỗi <span class="f">NO</span> có 1 N, nên đặt 2 trước <span class="f">NO</span>.</li>
+<li>Còn <span class="f">HNO<sub>3</sub></span>. Đếm N: vế kia có 3 × 2 + 2 = 8, nên vế có <span class="f">HNO<sub>3</sub></span> cũng cần 8. Mỗi <span class="f">HNO<sub>3</sub></span> có 1 N, nên hệ số là 8.</li>
+<li>Còn <span class="f">H<sub>2</sub>O</span>. Đếm H: vế kia có 8, nên vế có <span class="f">H<sub>2</sub>O</span> cũng cần 8. Mỗi <span class="f">H<sub>2</sub>O</span> có 2 H, nên hệ số là 4.</li>
 <li>Kiểm tra lại: mỗi vế đều có Cu 3, H 8, N 8, O 24. Phương trình đã cân bằng.</li>
 </ol></details>
 </article>
