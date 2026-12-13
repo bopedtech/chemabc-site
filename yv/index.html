@@ -21,5 +21,19 @@ small { opacity: .7; font-size: 14px; }
 <p>Học Hóa bằng game cùng Bé Bình: ghép ô nguyên tố thành công thức, cân bằng phương trình. Miễn phí trên Android.</p>
 <a href="https://play.google.com/store/apps/details?id=com.boped.chemabc&amp;referrer=utm_source%3Dyoutube%26utm_medium%3Dpaid%26utm_campaign%3Dyt_vn_promo">Tải ChemABC trên Google Play</a>
 <small>Chưa có bản cho iPhone.</small>
+<p id="tt" hidden style="font-size:15px;background:#FFF4D6;color:#5A4500;padding:10px 12px;border-radius:10px">Đang mở trong TikTok? Bấm dấu ⋯ ở góc trên, chọn "Mở trong trình duyệt", rồi bấm nút tải.</p>
+<script>
+(function(){
+  var a=document.querySelector('a[href*="play.google.com"]'); if(!a) return;
+  var ua=navigator.userAgent||'';
+  var tiktok=/musical_ly|BytedanceWebview|TikTok|trill/i.test(ua);
+  if(tiktok){document.getElementById('tt').hidden=false;}
+  if(!/Android/i.test(ua)) return;
+  var href=a.getAttribute('href'); var q=href.split('details?')[1]||'';
+  var intent='intent://details?'+q+'#Intent;scheme=market;package=com.android.vending;S.browser_fallback_url='+encodeURIComponent(href)+';end';
+  a.addEventListener('click',function(e){e.preventDefault();location.href=intent;});
+  
+})();
+</script>
 </body>
 </html>
