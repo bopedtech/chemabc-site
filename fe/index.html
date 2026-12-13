@@ -21,5 +21,19 @@ small { opacity: .7; font-size: 14px; }
 <p>Learn chemistry by playing with Bé Bình: build formulas from element tiles and balance equations. Free on Android.</p>
 <a href="https://play.google.com/store/apps/details?id=com.boped.chemabc&amp;referrer=utm_source%3Dfacebook%26utm_medium%3Dpaid%26utm_campaign%3Dmeta_en_traffic">Get ChemABC on Google Play</a>
 <small>No iPhone version yet.</small>
+<p id="tt" hidden style="font-size:15px;background:#FFF4D6;color:#5A4500;padding:10px 12px;border-radius:10px">Opened inside TikTok? Tap ⋯ at the top, choose "Open in browser", then tap the button.</p>
+<script>
+(function(){
+  var a=document.querySelector('a[href*="play.google.com"]'); if(!a) return;
+  var ua=navigator.userAgent||'';
+  var tiktok=/musical_ly|BytedanceWebview|TikTok|trill/i.test(ua);
+  if(tiktok){document.getElementById('tt').hidden=false;}
+  if(!/Android/i.test(ua)) return;
+  var href=a.getAttribute('href'); var q=href.split('details?')[1]||'';
+  var intent='intent://details?'+q+'#Intent;scheme=market;package=com.android.vending;S.browser_fallback_url='+encodeURIComponent(href)+';end';
+  a.addEventListener('click',function(e){e.preventDefault();location.href=intent;});
+  
+})();
+</script>
 </body>
 </html>
