@@ -353,8 +353,8 @@ body.share { min-height: 100vh; min-height: 100dvh; display: flex; flex-directio
 
 <section id="vi" lang="vi">
 <h1>Chính sách quyền riêng tư của ChemABC</h1>
-<!-- The effective date is a constant set on the day this page is published: change it here, in privacyPolicy.effective of src/i18n/{vi,en}/ui.json and the locked hash in site/__tests__/pages.test.ts together. -->
-<p class="date">Có hiệu lực từ ngày 12/12/2026</p>
+<!-- The effective date: `node scripts/policy-date.mjs 2027-01-01` writes it here and in the eight languages of the app. -->
+<p class="date">Có hiệu lực từ ngày 1/1/2027</p>
 
 <div class="summary"><p>ChemABC dành cho người từ 13 tuổi trở lên. App không có đăng nhập và không hỏi tên, email hay số điện thoại của bạn. App chỉ gửi về các con số tổng của từng ngày, ví dụ hôm đó chơi bao nhiêu ván hay làm đúng bao nhiêu câu. Các con số này không kèm mã máy, địa chỉ IP hay vị trí, nên không ai biết chúng đến từ máy nào. Bạn tắt được việc gửi trong Cài đặt › Quyền riêng tư. Hiện trong app không có gì phải trả tiền, thẻ hóa học cũng không bán. Quảng cáo trong app là quảng cáo không cá nhân hóa của Google AdMob. Quảng cáo toàn màn hình hiện nhiều nhất 100 lần mỗi ngày và không bao giờ hiện giữa chừng lúc bạn đang chơi hay đang làm bài.</p></div>
 
@@ -382,7 +382,8 @@ body.share { min-height: 100vh; min-height: 100dvh; display: flex; flex-directio
 <p>Khi không có mạng, app giữ tối đa 7 bản tổng trên máy và gửi khi có mạng lại.</p>
 
 <h2>Khi nào app bắt đầu gửi</h2>
-<p>App không gửi số liệu nào và không bật quảng cáo cho tới khi bạn đánh dấu ô &quot;Tôi đồng ý với Chính sách quyền riêng tư&quot; ở màn hình chào lúc mở app lần đầu, rồi bấm Bắt đầu. Chữ Chính sách quyền riêng tư trong câu đó mở chính sách này. App lưu lúc bạn đồng ý, chỉ trên máy. Từ lúc đó, chế độ gửi bật sẵn. Bạn tắt được bất cứ lúc nào trong Cài đặt › Quyền riêng tư.</p>
+<p>App không gửi số liệu nào và không bật quảng cáo cho tới khi bạn đánh dấu ô &quot;Đồng ý với chính sách quyền riêng tư&quot;, hiện ra sau khi ghép xong ba chất đầu tiên, rồi bấm Vào đảo. Ai đã đồng ý ở bản trước thì không cần làm lại. Chạm vào chữ chính sách quyền riêng tư trong ô đó để mở chính sách này. App lưu lúc bạn đồng ý, chỉ trên máy. Từ lúc đó, chế độ gửi bật sẵn. Bạn tắt được bất cứ lúc nào trong Cài đặt › Quyền riêng tư.</p>
+<p>Từ lần mở đầu tiên, ứng dụng tự đếm một vài thao tác ngay trên máy, ví dụ như đã mở ứng dụng, đã xem màn hình nào và đã xong bước giới thiệu nào. Đây là số tổng theo ngày, không có tên, không có email và không có mã thiết bị. Trước khi bạn đồng ý, không số liệu nào rời khỏi máy. Khi bạn đồng ý, các số đã đếm trước đó cũng sẽ được gửi đi.</p>
 <p>Ở Thụy Sĩ, trước quảng cáo đầu tiên, app hiện hộp hỏi ý kiến của Google về quảng cáo. Muốn đổi lựa chọn thì vào Cài đặt › Quyền riêng tư › Lựa chọn quảng cáo.</p>
 
 <h2>Góp ý và báo lỗi</h2>
@@ -400,12 +401,18 @@ body.share { min-height: 100vh; min-height: 100dvh; display: flex; flex-directio
 <p>Chúng tôi không bán dữ liệu và không đưa dữ liệu cho bên nào khác.</p>
 
 <h2>Quảng cáo</h2>
-<p>App hiện quảng cáo của Google AdMob và không có dải quảng cáo nhỏ. Ở Việt Nam, quảng cáo toàn màn hình chỉ có ảnh và chữ, không có video. Ở nước khác, quảng cáo này có thể là video ngắn. Ván chơi nào xong cũng có một quảng cáo ngắn trước khi hiện kết quả của ván, và kết quả được lưu trước khi quảng cáo hiện. Bài học, lượt luyện tập và đề thi thử thì quảng cáo hiện khi bạn đã xem kết quả và rời màn hình kết quả. Quảng cáo không bao giờ hiện lúc mở app, lúc bắt đầu hay giữa chừng. Không có quảng cáo sau ván đầu tiên bạn chơi, khi bạn bấm X thoát mà chưa có kết quả, sau một ván dưới 20 giây, khi app nhắc bạn nghỉ, và trong 1 phút sau một quảng cáo có thưởng. Mỗi ngày có nhiều nhất 100 lần. Quảng cáo có thưởng chỉ chạy khi bạn tự chọn xem, tối đa 10 lần mỗi ngày, ở 4 chỗ: chơi tiếp một ván, giữ chuỗi ngày, gợi ý trong đề thi thử và lấy thêm một vật phẩm khi đã hết.</p>
+<p>App hiện quảng cáo của Google AdMob và không có dải quảng cáo nhỏ. Ở Việt Nam, quảng cáo toàn màn hình chỉ có ảnh và chữ, không có video. Ở nước khác, quảng cáo này có thể là video ngắn. Ván chơi nào xong cũng có một quảng cáo ngắn trước khi hiện kết quả của ván, và kết quả được lưu trước khi quảng cáo hiện. Bài học, lượt luyện tập và lượt &quot;Luyện bài đã học&quot; thì quảng cáo hiện khi bạn đã xem kết quả và rời màn hình kết quả. Quảng cáo không bao giờ hiện lúc mở app, lúc bắt đầu hay giữa chừng. Không có quảng cáo sau ván đầu tiên bạn chơi, khi bạn bấm X thoát mà chưa có kết quả, sau một ván dưới 20 giây, khi app nhắc bạn nghỉ, và trong 1 phút sau một quảng cáo có thưởng. Mỗi ngày có nhiều nhất 100 lần. Quảng cáo có thưởng chỉ chạy khi bạn tự chọn xem, tối đa 10 lần mỗi ngày, ở 4 chỗ: chơi tiếp một ván, giữ chuỗi ngày, gợi ý trong &quot;Luyện bài đã học&quot; và lấy thêm một vật phẩm khi đã hết.</p>
 <p>Mọi yêu cầu quảng cáo chỉ xin quảng cáo không cá nhân hóa, tức là không dựa vào những gì bạn đã làm trước đó, và giới hạn nội dung quảng cáo ở mức PG.</p>
 <p>Để hiện quảng cáo và chống gian lận, Google tự thu một số dữ liệu qua bộ công cụ quảng cáo của họ: địa chỉ IP (có thể dùng để ước lượng vị trí chung), thao tác với quảng cáo, thông tin về hiệu năng của app và các mã định danh của máy. Trên Android 13 trở lên, app chặn quyền đọc mã quảng cáo. Trên Android cũ hơn, bộ công cụ của Google có thể đọc mã này. Google xử lý dữ liệu này theo Chính sách quyền riêng tư của Google.</p>
 
+<h2>Video từ YouTube</h2>
+<p>Ứng dụng chỉ liên hệ YouTube (Google) khi vào rạp phim. Từ đó, danh sách và ảnh bìa tải từ YouTube, video chỉ tải khi chạm bìa. Như mọi trang web, YouTube thấy địa chỉ IP điện thoại và chi tiết kỹ thuật của yêu cầu như loại máy. Mỗi yêu cầu video đều báo từ ứng dụng nào. Ứng dụng dùng trình phát tăng cường quyền riêng tư của YouTube, không gửi tên hay tiến độ, không gửi gì bạn làm trong ứng dụng. Phần YouTube nhận tuân theo chính sách quyền riêng tư của họ. Khung phát có thể hiện thông báo của họ hoặc video khác. Chỉ máy này nhớ video nào đã xem. Không muốn thì đừng vào rạp, phần còn lại vẫn dùng bình thường.</p>
+<p>Rạp phim trong ứng dụng hoạt động qua Dịch vụ API của YouTube. Chính sách quyền riêng tư của Google tại <a href="http://www.google.com/policies/privacy">http://www.google.com/policies/privacy</a> cho biết Google làm gì với dữ liệu nhận được. Trình phát video trong rạp có thể lưu cookie hoặc dữ liệu tương tự trên điện thoại rồi đọc lại. Bản thân ứng dụng không thể đọc dữ liệu đó.</p>
+<p>Khi xem video trong rạp, bạn cũng đồng ý với Điều khoản dịch vụ của YouTube tại <a href="https://www.youtube.com/t/terms">https://www.youtube.com/t/terms</a>. Nếu không đồng ý, bạn chỉ cần không mở rạp và dùng phần còn lại của ứng dụng.</p>
+<p>ChemABC không liên hệ TikTok cho tới khi bạn tự bấm nút &quot;Mở kênh trên TikTok&quot; trong rạp phim, và khi bấm thì TikTok mở ở ngoài app, từ lúc đó theo chính sách của TikTok.</p>
+
 <h2>Thông báo nhắc học</h2>
-<p>Nếu bạn cho phép, app tự đặt lịch nhắc học ngay trên máy, 2 đến 3 lần một ngày, không trước 6:30 sáng và không sau 21:30. Lúc đầu nhắc vào giờ cố định. Sau vài ngày học, app nhắc vào giờ bạn hay học. Ngày nào bạn đã học thì không nhắc nữa, và bạn ít vào app thì app nhắc thưa dần rồi dừng. Bản tổng chỉ ghi giờ nhắc đã khớp với giờ bạn hay học hay chưa, không ghi giờ cụ thể. Bạn tắt nhắc học bằng công tắc &quot;Nhắc học&quot; trong Cài đặt của app, hoặc tắt thông báo trong cài đặt của điện thoại.</p>
+<p>Nếu bạn cho phép, app tự đặt lịch nhắc học ngay trên máy, 2 đến 3 lần một ngày, không trước 6:30 sáng và không sau 21:30. Lúc đầu nhắc vào giờ cố định. Sau vài ngày học, app nhắc vào giờ bạn hay học. Ngày nào bạn đã học thì không nhắc nữa, và bạn ít vào app thì app nhắc thưa dần rồi dừng. Bản tổng chỉ ghi giờ nhắc đã khớp với giờ bạn hay học hay chưa, không ghi giờ cụ thể. Bạn tắt nhắc học bằng công tắc &quot;Nhắc học&quot; ở khu Nhà mình trong app, hoặc tắt thông báo trong cài đặt của điện thoại.</p>
 <p>Lời nhắc có thể kể một điều về hóa học, đố nhanh một câu, tóm tắt tuần học của bạn, hoặc báo tin về thẻ, Mùa và trang phục. App soạn các lời nhắc này ngay trên máy từ những gì bạn đã làm, không gửi gì đi và không nhận gì về.</p>
 <p>Thư viện thông báo mà app dùng có kèm phần nhận thông báo từ xa của Google (Firebase Cloud Messaging). App không thiết lập phần này, nên máy chủ không gửi được thông báo nào tới máy bạn.</p>
 
@@ -424,14 +431,14 @@ body.share { min-height: 100vh; min-height: 100dvh; display: flex; flex-directio
 <p>Tiến độ học, chuỗi ngày, tem ngày, cúp, điểm Mùa, thẻ hóa học, vật phẩm trong Túi đồ, Bảng chất, trang phục, kỷ lục, giờ nhắc, ngôn ngữ và âm thanh được lưu trong bộ nhớ của app trên máy bạn. Những thứ này không được gửi đi, ngoài các con số tổng đã kể ở trên.</p>
 
 <h2>Ai dùng ChemABC</h2>
-<p>ChemABC dành cho người từ 13 tuổi trở lên. App không hỏi tuổi và làm như nhau với mọi người: chỉ gửi con số tổng, không có mã máy, quảng cáo không cá nhân hóa. Phụ huynh có câu hỏi thì email cho chúng tôi.</p>
+<p>ChemABC dành cho người từ 13 tuổi trở lên. ChemABC không hỏi tuổi và hoạt động như nhau với mọi người: quảng cáo không cá nhân hóa và số liệu app gửi cho nhà phát triển chỉ là con số tổng, không có mã máy. Riêng khi bạn vào rạp phim, YouTube nhận dữ liệu như mục &quot;Video từ YouTube&quot; đã ghi. Phụ huynh có câu hỏi thì email cho chúng tôi.</p>
 
 <h2>Cách dừng gửi và xóa dữ liệu</h2>
 <ul>
   <li>Tắt công tắc &quot;Dữ liệu dùng app&quot; trong Cài đặt › Quyền riêng tư. App ngừng gửi và xóa các bản tổng còn chờ trên máy.</li>
   <li>Gỡ app sẽ xóa khỏi máy mọi dữ liệu của app, gồm tiến độ học và các bản tổng chưa gửi. Trên Android, bạn cũng có thể xóa dữ liệu của app trong phần cài đặt ứng dụng.</li>
   <li>Các bản tổng đã gửi không gắn với bạn hay máy của bạn, nên chúng tôi không có gì để tìm và xóa theo từng người. Nếu bạn muốn xóa một góp ý đã gửi, hãy email cho chúng tôi kèm nội dung đã viết.</li>
-  <li>Dữ liệu Google thu khi hiện quảng cáo thì bạn xem cách kiểm soát trong Chính sách quyền riêng tư của Google.</li>
+  <li>Vì YouTube thuộc Google, bạn có thể xem cách kiểm soát cả dữ liệu quảng cáo lẫn dữ liệu YouTube nhận khi xem video trong Chính sách quyền riêng tư của Google.</li>
 </ul>
 
 <h2>Thay đổi chính sách</h2>
@@ -443,7 +450,7 @@ body.share { min-height: 100vh; min-height: 100dvh; display: flex; flex-directio
 
 <section id="en" lang="en">
 <h1>ChemABC privacy policy</h1>
-<p class="date">Effective 12 December 2026</p>
+<p class="date">Effective 1 January 2027</p>
 
 <div class="summary"><p>ChemABC is for people aged 13 and over. It has no sign-in and never asks for your name, email or phone number. The app only sends us totals for each day, such as how many rounds were played or how many answers were right that day. These totals carry no device ID, IP address or location, so nobody can tell which phone they came from. You can turn sending off in Settings › Privacy. Nothing in the app costs money right now, and chemistry cards are not for sale. The ads in the app are non-personalised Google AdMob ads. Full-screen ads show at most 100 times a day and never in the middle of a round or a lesson.</p></div>
 
@@ -471,7 +478,8 @@ body.share { min-height: 100vh; min-height: 100dvh; display: flex; flex-directio
 <p>With no connection, the app keeps up to 7 summaries on your device and sends them once it is back online.</p>
 
 <h2>When the app starts sending</h2>
-<p>The app sends no usage data and starts no ads until you tick &quot;I agree to the Privacy Policy&quot; on the welcome screen of the first launch and press Start. The words Privacy Policy open this policy. The app keeps the time you agreed, on your phone only. From then on sending is on by default, and you can turn it off at any time in Settings › Privacy.</p>
+<p>The app sends no usage data and starts no ads until you tick &quot;I agree to the privacy policy&quot;, shown after you build your first three substances, and press Enter island. If you agreed in an earlier version, you do not need to do it again. The words privacy policy in that box open this policy. The app keeps the time you agreed, on your phone only. From then on sending is on by default, and you can turn it off at any time in Settings › Privacy.</p>
+<p>From the first launch, the app adds up a few actions on your device, like opening the app, which screens you see, and which intro steps you finish. These are daily totals and hold no name, email, or device ID. Until you agree, none of these totals leave your device. When you agree, the totals counted before that moment are sent too.</p>
 <p>In Switzerland, before the first ad, the app shows Google's ad consent form. To change your choice, go to Settings › Privacy › Ad choices.</p>
 
 <h2>Feedback and bug reports</h2>
@@ -489,12 +497,18 @@ body.share { min-height: 100vh; min-height: 100dvh; display: flex; flex-directio
 <p>We do not sell data and do not pass it to anyone else.</p>
 
 <h2>Ads</h2>
-<p>The app shows Google AdMob ads and no banner ads. In Vietnam, a full-screen ad has only pictures and text, never video. In other countries it can be a short video. After every game round, a short one shows before the round's result, and your result is saved before the ad shows. After a lesson, a practice set or a practice test, it shows once you have seen the result and left the result screen. It never shows when the app opens, when something starts, or in the middle of it. There is no ad after your very first round, when you leave with X before there is a result, after a round shorter than 20 seconds, when the app reminds you to take a break, or within 1 minute of a rewarded ad. It shows at most 100 times a day. A rewarded ad plays only when you choose to watch it, up to 10 a day, in 4 places: continuing a round, keeping your streak, a hint in a practice test, and one more of an item you have run out of.</p>
+<p>The app shows Google AdMob ads and no banner ads. In Vietnam, a full-screen ad has only pictures and text, never video. In other countries it can be a short video. After every game round, a short one shows before the round's result, and your result is saved before the ad shows. After a lesson, a practice set or &quot;Bell Check&quot;, it shows once you have seen the result and left the result screen. It never shows when the app opens, when something starts, or in the middle of it. There is no ad after your very first round, when you leave with X before there is a result, after a round shorter than 20 seconds, when the app reminds you to take a break, or within 1 minute of a rewarded ad. It shows at most 100 times a day. A rewarded ad plays only when you choose to watch it, up to 10 a day, in 4 places: continuing a round, keeping your streak, a hint in &quot;Bell Check&quot;, and one more of an item you have run out of.</p>
 <p>Every ad request asks for non-personalised ads only, meaning ads that do not use what you did before, and limits ad content to the PG rating.</p>
 <p>To show ads and prevent fraud, Google collects some data itself through its ads SDK: the IP address (which can be used to estimate a general location), interactions with ads, app performance information and device identifiers. On Android 13 and later the app blocks access to the advertising ID. On older Android versions, Google's SDK may read it. Google handles this data under the Google Privacy Policy.</p>
 
+<h2>Videos from YouTube</h2>
+<p>The app contacts YouTube (Google) only when you enter the cinema. Then the list and covers load from YouTube; videos load only when you tap a cover. Like any site, YouTube sees the phone's IP address and technical request info, like phone type. Each video request names this app. It uses YouTube's privacy-enhanced player and sends no name or progress. Nothing you did in the app goes to YouTube. Its privacy policy covers what it receives. The player frame may show YouTube's own messages or other videos. Only this phone remembers watched videos. To avoid this, stay out of the cinema; the rest works without it.</p>
+<p>The cinema in the app uses YouTube API Services. The Google Privacy Policy at <a href="http://www.google.com/policies/privacy">http://www.google.com/policies/privacy</a> explains what Google does with the data it receives. The video player inside the cinema may store cookies or similar data on your phone and read them again. The app itself cannot read them.</p>
+<p>When you watch a video in the cinema, you also agree to the YouTube Terms of Service at <a href="https://www.youtube.com/t/terms">https://www.youtube.com/t/terms</a>. If you do not agree, you can leave the cinema closed and use the rest of the app.</p>
+<p>ChemABC does not contact TikTok until you tap the &quot;Open TikTok channel&quot; button in the cinema, which opens TikTok outside the app, with TikTok's policy applying from then on.</p>
+
 <h2>Reminders</h2>
-<p>If you allow it, the app schedules study reminders on your device, 2 to 3 a day, never before 6:30 in the morning or after 21:30. At first they come at set times. After a few days of study, they come at the hours you usually study. On a day you have already studied there are no more reminders, and if you open the app less, they come less often and then stop. The summary only counts whether the reminder times follow your study hours yet, never the times themselves. You can turn reminders off with the &quot;Study reminders&quot; switch in the app's Settings, or turn off notifications in your phone's settings.</p>
+<p>If you allow it, the app schedules study reminders on your device, 2 to 3 a day, never before 6:30 in the morning or after 21:30. At first they come at set times. After a few days of study, they come at the hours you usually study. On a day you have already studied there are no more reminders, and if you open the app less, they come less often and then stop. The summary only counts whether the reminder times follow your study hours yet, never the times themselves. You can turn reminders off with the &quot;Study reminders&quot; switch in &quot;Your Cottage&quot; in the app, or turn off notifications in your phone's settings.</p>
 <p>A reminder may share a chemistry fact, ask a quick question, sum up your week, or tell you about your cards, the Season and outfits. The app writes these reminders on your device from what you have done, and sends or receives nothing for them.</p>
 <p>The notification library the app uses includes Google's remote push service (Firebase Cloud Messaging). The app does not set it up, so no notification is ever pushed to your device from a server.</p>
 
@@ -513,14 +527,14 @@ body.share { min-height: 100vh; min-height: 100dvh; display: flex; flex-directio
 <p>Your progress, streak, daily stamps, cups, Season points, chemistry cards, items in the Bag, the compound table, outfits, best scores, reminder times, language and sound settings are kept in the app's storage on your device. None of this is sent anywhere, apart from the totals described above.</p>
 
 <h2>Who ChemABC is for</h2>
-<p>ChemABC is for people aged 13 and over. The app asks no one's age and works the same way for everyone: totals only, no device ID, non-personalised ads. Parents with questions can email us.</p>
+<p>ChemABC is for people aged 13 and over. ChemABC does not ask for your age and works the same for everyone: ads are not personalised, and the numbers the app sends to the developer are totals only, with nothing that identifies your device. When you enter the cinema, YouTube receives data as stated in the &quot;Videos from YouTube&quot; section. Parents with questions can email us.</p>
 
 <h2>How to stop sending or remove data</h2>
 <ul>
   <li>Turn off the &quot;App usage data&quot; switch in Settings › Privacy. The app stops sending and deletes the summaries waiting on your device.</li>
   <li>Uninstalling the app removes all of its data from your device, including your progress and any unsent summaries. On Android you can also clear the app's data in the app settings.</li>
   <li>The summaries already sent are not linked to you or your phone, so there is nothing we could find and delete for one person. To delete feedback you sent, email us with the text you wrote.</li>
-  <li>For the data Google collects when showing ads, see the controls described in Google's Privacy Policy.</li>
+  <li>Because YouTube is part of Google, you can see how to control both ad data and the data YouTube receives when you watch videos in Google's Privacy Policy.</li>
 </ul>
 
 <h2>Changes</h2>
@@ -531,7 +545,7 @@ body.share { min-height: 100vh; min-height: 100dvh; display: flex; flex-directio
 </section>
 <section id="id" lang="id">
 <h1>Kebijakan privasi ChemABC (ringkasan bahasa Indonesia)</h1>
-<p class="date">Berlaku sejak 12 Desember 2026</p>
+<p class="date">Berlaku sejak 1 Januari 2027</p>
 <p>Ringkasan ini untuk pengguna di Indonesia. Versi lengkap ada dalam bahasa Inggris di atas. Jika ada perbedaan, versi bahasa Inggris yang berlaku.</p>
 <h2>Usia minimum</h2>
 <p>ChemABC ditujukan untuk pengguna berusia 13 tahun ke atas.</p>
@@ -543,6 +557,11 @@ body.share { min-height: 100vh; min-height: 100dvh; display: flex; flex-directio
 <p>Data dikirim melalui koneksi terenkripsi ke PostHog Cloud, dengan server di Amerika Serikat, dan disimpan selama satu tahun. Kami tidak menjual data dan tidak memberikannya kepada pihak lain.</p>
 <h2>Iklan</h2>
 <p>Aplikasi menampilkan iklan Google AdMob yang tidak dipersonalisasi, dengan konten paling tinggi berperingkat PG. Di luar Vietnam, iklan layar penuh bisa berupa video pendek. Iklan berhadiah hanya diputar jika Anda memilih untuk menontonnya. Google mengumpulkan sebagian data sendiri melalui SDK iklannya, sesuai Kebijakan Privasi Google.</p>
+<h2>Video dari YouTube</h2>
+<p>Aplikasi hanya menghubungi YouTube (Google) saat kamu masuk bioskop untuk memuat daftar dan sampul; video hanya saat sampul diketuk. Seperti situs lain, YouTube melihat IP-mu dan info teknis permintaan (jenis ponsel). Tiap permintaan video menyebut aplikasi asalnya. Pemutar privasi lanjutan YouTube dipakai tanpa mengirim nama atau progres. Aktivitasmu di aplikasi tidak dikirim. Yang diterima mengikuti kebijakan privasi YouTube. Bingkai pemutarnya bisa menampilkan pesan YouTube atau video lain. Video yang ditonton hanya diingat di ponsel ini. Jika tidak mau, jangan masuk bioskop; sisanya tetap berjalan tanpa itu.</p>
+<p>Bioskop di aplikasi ini bekerja melalui Layanan API YouTube. Kebijakan Privasi Google di <a href="http://www.google.com/policies/privacy">http://www.google.com/policies/privacy</a> menjelaskan apa yang dilakukan Google terhadap data yang diterimanya. Pemutar video di dalam bioskop bisa menyimpan cookie atau data serupa di ponselmu dan membacanya lagi. Aplikasi ini sendiri tidak bisa membacanya.</p>
+<p>Saat kamu menonton video di bioskop, kamu juga menyetujui Persyaratan Layanan YouTube di <a href="https://www.youtube.com/t/terms">https://www.youtube.com/t/terms</a>. Jika tidak setuju, kamu cukup tidak membuka bioskop dan tetap memakai bagian lain dari aplikasi ini.</p>
+<p>ChemABC tidak menghubungi TikTok sampai kamu sendiri mengetuk tombol &quot;Buka akun di TikTok&quot; di bioskop, yang membuka TikTok di luar aplikasi dan sejak saat itu kebijakan TikTok berlaku.</p>
 <h2>Menghentikan pengiriman dan menghapus data</h2>
 <p>Matikan sakelar "App usage data" di Settings › Privacy. Aplikasi berhenti mengirim dan menghapus ringkasan yang belum terkirim. Menghapus aplikasi akan menghapus semua datanya dari perangkat Anda.</p>
 <h2>Kontak dan pelaporan</h2>
